@@ -16,6 +16,8 @@ const posts = defineCollection({
     pubDate: z.coerce.date(),
     /** 수정일 (선택) */
     updatedDate: z.coerce.date().optional(),
+    /** 뉴스 섹션 (필수) — 글 목록과 글 상단에 표시 */
+    section: z.enum(['사회', '경제', '산업', '문화', '국제']),
     /** 태그 목록 (선택) */
     tags: z.array(z.string()).default([]),
     /** 대표 이미지 경로 (선택) 예: '/images/foo.jpg' */
