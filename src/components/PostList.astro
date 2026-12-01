@@ -1,5 +1,5 @@
 ---
-import { formatDate, readingTime, type Post } from '../lib/posts';
+import { formatDate, type Post } from '../lib/posts';
 import AdSlot from './AdSlot.astro';
 
 interface Props {
@@ -24,7 +24,7 @@ const { posts, adAfter = 4, thumbs = true } = Astro.props;
                   {formatDate(post.data.pubDate)}
                 </time>
                 <span aria-hidden="true">·</span>
-                <span>{readingTime(post.body)}분 분량</span>
+                <span>{post.data.section}</span>
                 {post.data.series && (
                   <>
                     <span aria-hidden="true">·</span>
