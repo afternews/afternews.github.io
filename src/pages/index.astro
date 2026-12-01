@@ -10,7 +10,6 @@ import {
   getAllSeries,
   tagToSlug,
   formatDate,
-  readingTime,
 } from '../lib/posts';
 
 const posts = await getPublishedPosts();
@@ -47,7 +46,7 @@ const series = await getAllSeries();
                     {formatDate(p.data.pubDate)}
                   </time>
                   <span aria-hidden="true">·</span>
-                  <span>{readingTime(p.body)}분</span>
+                  <span>{p.data.section}</span>
                 </div>
                 <h2>{p.data.title}</h2>
                 <p>{p.data.description}</p>
