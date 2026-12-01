@@ -11,7 +11,6 @@ import { SITE } from '../../site.config';
 import {
   getPublishedPosts,
   formatDate,
-  readingTime,
   relatedPosts,
   tagToSlug,
   type Post,
@@ -71,7 +70,7 @@ const pageUrl = new URL(`/posts/${post.id}`, Astro.site ?? SITE.url).href;
           )
         }
         <span aria-hidden="true">·</span>
-        <span>{readingTime(post.body)}분 분량</span>
+        <span>{d.section}</span>
       </div>
       {
         d.tags.length > 0 && (
@@ -172,7 +171,7 @@ const pageUrl = new URL(`/posts/${post.id}`, Astro.site ?? SITE.url).href;
                             {formatDate(p.data.pubDate)}
                           </time>
                           <span aria-hidden="true">·</span>
-                          <span>{readingTime(p.body)}분</span>
+                          <span>{p.data.section}</span>
                         </div>
                         <h2 class="post-item__title" style="font-size:1.1rem">
                           {p.data.title}
