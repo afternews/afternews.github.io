@@ -1,6 +1,6 @@
 ---
-title: "호르무즈 해협 한 번 통과에 보험료 138억원, 이란 통행료의 다섯 배"
-description: 호르무즈 해협을 지나는 배 한 척이 내는 전쟁위험보험료는 최대 138억원으로 이란 통행료의 다섯 배입니다. 하루 130척이던 통과 선박이 10척 안팎에 머무는 것도, 그 비용이 한국 기름값에 얹히는 것도 이 보험료 때문입니다.
+title: "미국이 400억 달러 재보험을 내놨는데도 호르무즈 해협에 배가 돌아오지 않은 이유"
+description: 미국 정부가 내놓은 400억 달러 규모 재보험은 5월 중순까지 이용 실적이 0건이었습니다. 선주들이 따진 것은 보험료가 아니라 선원과 배의 안전이었고, 그사이 국내 중소 선사들은 치솟은 보험료와 운항 중단 손실을 떠안았습니다.
 pubDate: 2026-08-25
 section: 국제
 tags: ['구조 읽기', '자료 해부']
@@ -8,83 +8,111 @@ cover: '/images/strait.png'
 coverAlt: '해질 무렵 양쪽에서 산이 밀고 들어오는 좁은 바닷길. 생성형 AI로 만든 이미지입니다.'
 featured: true
 references:
-  - title: 'Iran has lost significant control of the Strait of Hormuz'
-    url: 'https://www.cnn.com/2026/08/18/business/iran-strait-of-hormuz-oil'
-    source: CNN Business
-    date: 2026-08-18
-  - title: '60 days of a broken US-Iran MoU: the market stopped waiting for Hormuz'
-    url: 'https://www.kpler.com/blog/60-days-of-a-broken-us-iran-mou-the-market-stopped-waiting-for-hormuz'
-    source: Kpler
-    date: 2026-08-19
   - title: 'Are ships passing Hormuz more willing to defy Iran or US? What data shows'
     url: 'https://www.aljazeera.com/news/2026/8/20/are-hormuz-ships-more-willing-to-defy-iran-or-the-us-what-data-shows'
     source: Al Jazeera
     date: 2026-08-20
-  - title: 'Safety concerns, not insurance availability, driving reduced vessel traffic in the Strait of Hormuz'
-    url: 'https://lmalloyds.com/safety-concerns-not-insurance-availability-driving-reduced-vessel-traffic-in-the-strait-of-hormuz/'
-    source: Lloyd's Market Association
+  - title: '60 days of a broken US-Iran MoU: the market stopped waiting for Hormuz'
+    url: 'https://www.kpler.com/blog/60-days-of-a-broken-us-iran-mou-the-market-stopped-waiting-for-hormuz'
+    source: Kpler
+    date: 2026-08-19
   - title: 'Middle East shipping insurance costs rise on Hormuz risks: Marsh'
     url: 'https://www.spglobal.com/energy/en/news-research/latest-news/shipping/072226-middle-east-shipping-insurance-costs-rise-on-hormuz-risks-marsh'
     source: S&P Global Commodity Insights
     date: 2026-07-22
-  - title: '이란 매체 “호르무즈 통행료 징수 단계…선박당 150만~200만 달러”'
-    url: 'https://www.dt.co.kr/article/12066312'
-    source: 디지털타임스
-  - title: '이란 의회, 호르무즈 통행료 징수안 승인'
-    url: 'https://www.khan.co.kr/article/202603312018005'
-    source: 경향신문
-    date: 2026-03-31
-  - title: 'IMO, 트럼프 ‘호르무즈 20% 통행료’ 정면 반대…“법적 근거 없다”'
-    url: 'https://www.koreapost.com/news/articleView.html?idxno=48993'
-    source: 코리아포스트
-  - title: '글로벌 8개 해운단체, 호르무즈 통항료 부과 반대 공동 성명'
-    url: 'https://www.oceanpress.co.kr/news/article.html?no=30840'
-    source: 오션프레스
-  - title: 'US Doubles Hormuz Reinsurance Guarantees to $40 Billion With New Partners'
-    url: 'https://www.insurancejournal.com/news/international/2026/04/06/864586.htm'
-    source: Insurance Journal
-    date: 2026-04-06
-  - title: 'Washington’s $40 billion Hormuz insurance fix: zero takers'
-    url: 'https://www.insurancebusinessmag.com/us/news/breaking-news/washingtons-40-billion-hormuz-insurance-fix-zero-takers-575507.aspx'
-    source: Insurance Business
-  - title: '호르무즈 묶인 중소 선사들, 하루 5.8억 손실… 정부 지원금은 14억뿐'
-    url: 'https://www.thepublic.kr/news/articleView.html?idxno=301048'
-    source: 더퍼블릭
-  - title: '호르무즈 통과 한 번에 30억…국적선 ‘보험료 폭탄’'
-    url: 'https://www.ebn.co.kr/news/articleView.html?idxno=1710359'
-    source: EBN
   - title: '호르무즈 해협 내측 우리 선박·선원 현황 브리핑'
     url: 'https://www.korea.kr/news/policyNewsView.do?newsId=156769092'
     source: 대한민국 정책브리핑
+    date: 2026-07-01
+  - title: '호르무즈에 통행료?…캐나다·카자흐·아프리카서 원유 확보 다변화'
+    url: 'https://www.mt.co.kr/industry/2026/06/24/2026062411371227780'
+    source: 머니투데이
+    date: 2026-06-24
+  - title: '호르무즈 통과 한 번에 30억…국적선 ‘보험료 폭탄’'
+    url: 'https://www.ebn.co.kr/news/articleView.html?idxno=1710359'
+    source: EBN
+    date: 2026-05-28
   - title: '금융당국, 호르무즈 해협 국내 중소·중견선사 선박에 국가 공동보험 지원'
     url: 'https://www.newspim.com/news/view/20260521001239'
     source: 뉴스핌
     date: 2026-05-21
-  - title: 'Oman, IMO establish temporary shipping corridor in Hormuz'
-    url: 'https://www.muscatdaily.com/2026/06/24/oman-imo-establish-temporary-shipping-corridor-in-hormuz/'
-    source: Muscat Daily
-    date: 2026-06-24
-  - title: '두바이유, 배럴당 166달러 넘어 사상 최고치 경신'
-    url: 'https://www.theguru.co.kr/news/article.html?no=99494'
-    source: 더구루
+  - title: 'Washington’s $40 billion Hormuz insurance fix: zero takers'
+    url: 'https://www.insurancebusinessmag.com/us/news/breaking-news/washingtons-40-billion-hormuz-insurance-fix-zero-takers-575507.aspx'
+    source: Insurance Business
+    date: 2026-05-17
+  - title: '호르무즈 묶인 중소 선사들, 하루 5.8억 손실… 정부 지원금은 14억뿐'
+    url: 'https://www.thepublic.kr/news/articleView.html?idxno=301048'
+    source: 더퍼블릭
+    date: 2026-04-14
+  - title: 'Safety concerns, not insurance availability, driving reduced vessel traffic in the Strait of Hormuz'
+    url: 'https://lmalloyds.com/safety-concerns-not-insurance-availability-driving-reduced-vessel-traffic-in-the-strait-of-hormuz/'
+    source: Lloyd's Market Association
+    date: 2026-03-23
+  - title: '해수부, 선사에 운항 자제 권고'
+    url: 'https://www.seoul.co.kr/news/economy/2026/03/02/20260302005004'
+    source: 서울신문
+    date: 2026-03-02
 ---
 
-호르무즈 해협을 한 번 지나는 유조선은 지금 보험료로만 최대 1000만달러, 약 138억원을 냅니다. 이란이 같은 배에 요구하는 통행료는 많아야 28억원 정도입니다.
+주유소 기름값이 오르면 뉴스에는 어김없이 호르무즈 해협이 등장합니다. 한국이 올해 1\~5월 수입한 원유 가운데 62.8%가 중동산이기 때문입니다. 중동에서 원유를 실은 유조선 상당수는 페르시아만을 빠져나와 호르무즈 해협을 통과한 뒤 한국으로 옵니다.
 
-8월 들어 "이란이 해협 통제권을 잃고 있다"는 기사가 잇따랐지만, 미군이 이란을 몰아낸 일도 이란이 물러선 일도 없었습니다. 해협을 지나는 배는 전쟁 전 하루 130척에서 10척 안팎으로 줄었습니다. 선사들은 이란 연안을 피해 오만 쪽 임시 항로로 돌거나 아예 배를 띄우지 않습니다.
+그런데 2월 말 미국과 이스라엘이 이란을 공습한 뒤 이 바닷길을 지나는 배가 급격히 줄었습니다. 미국 정부는 배가 공격받았을 때 보험사가 지급해야 할 손실을 일부 대신 부담하겠다며 재보험까지 내놨습니다. 전쟁 위험이 커지면서 보험사가 혼자 감당하기 어려워진 손실을 정부가 나눠 맡겠다는 것이었습니다.
 
-배 한 척 값이 1000억원대라서, 화물을 맡기는 정유사와 배 살 돈을 빌려준 은행은 보험 가입을 계약 조건으로 적어 둡니다. 보험료를 감당하지 못하는 배는 선장이 갈 수 있다고 판단해도 출항하지 못합니다. 해협을 오가는 배를 줄인 것은 이란의 미사일도 미국의 함대도 아니고, 런던 보험시장이 매주 새로 매기는 이 보험료입니다.
+하지만 보험을 마련해도 배는 돌아오지 않았습니다. 8월 1일부터 19일까지 호르무즈 해협을 통과한 배는 하루 평균 12척 남짓이었습니다. 공습 전 하루 130척가량이 오가던 것과 비교하면 10분의 1에도 못 미칩니다. 그나마 통과한 배 가운데 열 척 중 여섯 척은 위치 신호가 꺼져 있거나 항로를 확인할 수 없는 상태였습니다.
 
-한국은 원유 수입의 약 70%가 이 해협을 지나고, 카타르산 LNG는 돌아갈 길이 없습니다. 배 한 척에 붙는 138억원은 시차를 두고 주유소 가격과 전기요금에 들어옵니다.
+보험을 마련해 주면 배가 다시 움직일 것이라는 미국의 계산은 왜 빗나갔을까요?
 
-## 먼저, 이 해협이 왜 그렇게 중요한가
+## 한 번 지나는 데 배값의 최대 10%가 보험료로 나갔다
 
-호르무즈 해협은 페르시아만과 인도양을 잇는 좁은 바닷길입니다. 가장 좁은 곳의 폭이 39km. 서울에서 수원 정도 거리입니다.
+전쟁이 벌어진 바다를 지나는 선박은 평소 가입하는 보험과 별도로 전쟁위험보험에 들어야 합니다. 공격이나 전쟁으로 배가 파손되거나 손실을 입었을 때를 대비하는 보험입니다. 보험료는 배값에 일정한 요율을 곱해 계산합니다.
 
-이 좁은 길로 전 세계 해상 원유의 약 20~25%, LNG의 약 20%가 지나갑니다. 사우디아라비아, 아랍에미리트, 쿠웨이트, 카타르, 이라크가 수출하는 기름과 가스가 전부 여기를 통과합니다.
+호르무즈 해협의 전쟁위험보험 요율은 전쟁 전만 해도 배값의 0.1\~0.2% 수준이었습니다. 하지만 전쟁이 길어지면서 가파르게 뛰었습니다.
+
+| 시점 | 요율(배값 대비) | 전한 곳 |
+|---|---|---|
+| 전쟁 전 | 0.1\~0.2% | 재보험 중개사 하우든 리, 국내 언론 보도 |
+| 3월 | 2\~3% | 재보험 중개사 하우든 리 |
+| 4월 | 최대 3\~5% | 국내 언론 보도 |
+| 7월 | 7.5\~10% | 보험 중개사 마시 |
+
+실제 선사가 부담한 보험료도 상당했습니다. 국내 최대 선사 HMM의 유니버설 위너호는 5월 20일 호르무즈 해협을 통과하면서 보험료로 약 200만 달러, 당시 환율로 약 30억 원을 낸 것으로 EBN이 보도했습니다.
+
+미국 보험 전문지 인슈어런스비즈니스는 같은 달 해운 전문지 보도를 인용해 미국과 연관된 초대형 유조선의 경우 한 차례 운항에 1000만\~1400만 달러의 보험료가 제시되기도 했다고 전했습니다.
+
+보험료는 이후에도 올랐습니다. 7월에는 배값의 7.5\~10%까지 요율이 치솟았습니다. 배값이 1억 달러라면 해협을 한 번 통과하는 데만 750만\~1000만 달러를 보험료로 내야 한다는 뜻입니다. 배값의 최대 10분의 1을 한 번의 항해에 쓰는 셈입니다.
+
+이 정도면 선주가 운항을 망설이는 것도 이상하지 않습니다. 보험업계는 배가 멈춘 이유를 다른 데서 찾았습니다.
+
+## 보험금으로 목숨을 되돌릴 수는 없다, 400억 달러 재보험이 쓰이지 않은 이유
+
+보험료가 몇 달 사이 열 배 넘게 오르자 보험을 구하지 못해 배가 멈췄다는 해석이 나왔습니다. 하지만 보험업계의 진단은 달랐습니다.
+
+런던 보험업계 단체인 로이즈시장협회(LMA)는 3월 23일 전쟁위험보험을 런던 시장에서 여전히 가입할 수 있다고 밝혔습니다. 회원사를 대상으로 조사한 결과, 88%는 미국이나 영국과 연관된 선박의 선체도 전쟁위험보험으로 인수할 의향이 있다고 답했습니다.
+
+보험을 구할 수 있는데도 배가 움직이지 않은 이유는 따로 있었습니다. 선주와 선장이 가장 먼저 따진 것은 선원과 선박의 안전이었습니다.
+
+LMA에 따르면 발표 당시까지 숨진 선원은 최소 11명이었고, 약 2만 명의 선원이 위험에 노출돼 있었습니다. 협회는 선장과 선주가 선원과 선박에 닥칠 위험을 감당하기 어렵다고 판단해 운항을 줄였다고 설명했습니다.
+
+보험은 사고가 난 뒤 손실을 보상하는 장치입니다. 배가 공격받는 것을 막아주지는 못합니다. 배와 화물이 파손되면 보험금으로 경제적 손실을 메울 수 있지만, 목숨을 잃은 선원을 되살릴 수는 없습니다. 선주에게는 보험료를 더 내는 것보다 아예 배를 띄우지 않는 편이 나은 상황이 된 것입니다.
+
+미국 정부는 5월 해군 호위와 재보험을 묶어 통항을 되살리려 했습니다. 여기서 재보험은 선주가 직접 가입하는 보험이 아닙니다. 선주가 가입한 보험사가 큰 사고에 대비해 다시 가입하는 보험입니다. 보험사가 감당하기 어려운 손실을 다른 보험사나 정부가 나눠 맡는 구조입니다.
+
+미국 정부의 재보험은 미국 개발금융공사(DFC)가 운영했습니다. 다만 아무 배나 이용할 수 있는 것은 아니었습니다. 미 해군의 호위를 받는 선박만 대상이었습니다.
+
+호위 작전은 오래가지 못했습니다. 5월 초 호위 작전으로 두 척이 해협을 통과한 뒤 추가 작전은 이어지지 않았습니다. 호위를 받을 배가 없으니 재보험을 이용할 배도 없었습니다.
+
+결과는 실적 0건이었습니다. 인슈어런스비즈니스는 5월 17일 미국 정부가 내놓은 400억 달러 규모 재보험으로 보장받고 해협을 지난 배가 한 척도 없다고 보도했습니다. 미국은 보험사가 위험을 감당하지 못하는 상황을 해결하려 했지만, 정작 선주들이 걱정한 것은 보험금으로 해결할 수 없는 전쟁의 위험이었습니다.
+
+## 8월에 해협을 지난 배, 열 척 중 여섯 척은 항로가 확인되지 않았다
+
+8월 들어서도 공격 피해 소식은 이어졌습니다. 알자지라는 8월 20일 아랍에미리트 국영 석유회사 ADNOC가 전쟁이 시작된 뒤 자사 선박 15척이 공격받았다고 밝혔다고 전했습니다.
+
+이런 상황에서는 배가 해협을 통과했는지뿐 아니라 어떤 경로로 지나갔는지도 중요합니다. 하지만 공개된 자료만으로는 통과한 배들의 항로를 정확히 파악하기 어려워졌습니다.
+
+선박은 선박자동식별장치(AIS)를 통해 자신의 위치와 항로를 주변 선박과 관제소에 자동으로 알립니다. 선박이 이 신호를 끄면 외부에서는 위치를 확인하기 어렵습니다. 선박 위치를 바탕으로 물동량을 집계하는 자료에도 이런 배들은 제대로 잡히지 않습니다.
 
 <figure style="margin:2.2rem 0;">
-  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:.8rem;">호르무즈 해협 개념도 &mdash; 축척과 해안선은 단순화했습니다</figcaption>
+  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:.8rem;">호르무즈 해협의 세 항로 개념도 &mdash; 축척과 해안선은 단순화했습니다</figcaption>
 <svg viewBox="0 0 820 440" role="img" aria-label="호르무즈 해협 개념도" style="width:100%;height:auto;display:block;">
   <defs>
     <marker id="hzArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
@@ -97,194 +125,54 @@ references:
         fill="currentColor" opacity="0.09" stroke="currentColor" stroke-opacity="0.3" stroke-width="2.5"/>
   <path d="M36,206 C200,220 350,212 462,190 C580,180 670,198 776,206" fill="none" stroke="currentColor" stroke-width="3.5" opacity="0.9" marker-end="url(#hzArrow)"/>
   <path d="M36,286 C210,304 366,292 468,202 C580,258 680,288 776,298" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="12 10" opacity="0.5" marker-end="url(#hzArrow)"/>
+  <path d="M36,150 C200,152 360,150 466,174 C580,160 680,150 776,148" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round" opacity="0.8" marker-end="url(#hzArrow)"/>
   <path d="M470,132 V152" stroke="currentColor" stroke-width="2.5" opacity="0.5"/>
   <g font-size="24" fill="currentColor" font-family="inherit">
     <text x="30" y="62" opacity="0.75">이란</text>
     <text x="30" y="398" opacity="0.75">아랍에미리트</text>
     <text x="470" y="330" opacity="0.75" text-anchor="middle">오만</text>
-    <text x="30" y="168" opacity="0.5">페르시아만</text>
-    <text x="790" y="150" opacity="0.5" text-anchor="end">오만만 → 인도양</text>
-    <text x="470" y="122" opacity="0.8" text-anchor="middle">가장 좁은 곳 39km</text>
-    <text x="196" y="190" opacity="0.7">기존 항로</text>
-    <text x="140" y="272" opacity="0.55">오만 임시 항로</text>
+    <text x="30" y="138" opacity="0.5">페르시아만</text>
+    <text x="790" y="262" opacity="0.5" text-anchor="end">오만만 → 인도양</text>
+    <text x="600" y="136" opacity="0.7">이란 쪽 항로</text>
+    <text x="470" y="122" opacity="0.8" text-anchor="middle">가장 좁은 곳</text>
+    <text x="196" y="190" opacity="0.7">전쟁 전 항로</text>
+    <text x="140" y="272" opacity="0.55">오만 쪽 남쪽 항로</text>
   </g>
 </svg>
 </figure>
 
-한국은 특히 취약합니다. 에너지의 94%를 수입하고, 그중 **원유의 약 70%가 이 해협을 지납니다.** 카타르에서 들여오는 LNG는 아예 우회로가 없습니다. 반도체 공정에 쓰는 헬륨도 이 LNG를 만들 때 나오는 부산물이라 같은 병목에 걸립니다.
+해운 데이터 업체 케이플러의 자료를 알자지라가 정리한 결과를 보면 상황이 더 분명해집니다. 8월 1일부터 19일까지 호르무즈 해협을 통과한 배는 모두 236척이었습니다. 이 가운데 위치 신호를 켜고 지나 항로까지 확인된 배는 88척에 불과했습니다.
 
-<figure style="margin:2.2rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:1.4rem 1.8rem;">
-  <div style="min-width:0;"><div style="font-size:2rem;font-weight:700;line-height:1.1;">70%</div>
-  <div style="font-size:.85rem;opacity:.7;margin-top:.35rem;">한국 원유 수입 중 이 해협 통과 비중</div></div>
-  <div style="min-width:0;"><div style="font-size:2rem;font-weight:700;line-height:1.1;">94%</div>
-  <div style="font-size:.85rem;opacity:.7;margin-top:.35rem;">한국의 에너지 수입 의존도</div></div>
-  <div style="min-width:0;"><div style="font-size:2rem;font-weight:700;line-height:1.1;">0</div>
-  <div style="font-size:.85rem;opacity:.7;margin-top:.35rem;">카타르산 LNG의 우회 항로</div></div>
-</figure>
+이란 연안 쪽 항로를 이용한 배가 83척, 오만 쪽 항로를 이용한 배가 3척, 전쟁 전 항로를 이용한 배가 2척이었습니다. 나머지 148척은 위치 신호가 꺼져 있거나 항로를 분류할 수 없었습니다. 열 척 중 여섯 척은 어디로 지나갔는지 외부에서 확인하기 어려웠다는 뜻입니다.
 
-즉 이 글에 나오는 숫자들은 남의 나라 이야기가 아니라, 시차를 두고 우리 주유소 가격표와 전기요금 고지서에 도착하는 숫자입니다.
+케이플러는 8월 17일 미국과 이란의 60일짜리 임시 합의가 추가 합의 없이 끝난 상황도 별도로 분석했습니다. 합의 기간에 오만 쪽 남쪽 항로를 이용한 배는 둘째 주 48회로 가장 많았습니다. 하지만 넷째 주부터는 사실상 자취를 감췄습니다.
 
-## 6개월 동안 일어난 일
+반대로 항로를 분류할 수 없는 배의 비중은 분석 기간 내내 44% 아래로 내려가지 않았습니다. 마지막 주에는 80%를 넘었습니다. 해협을 통과한 배가 몇 척인지는 집계할 수 있어도, 실제로 어떤 경로를 이용했는지는 확인하기 어려운 상황이 이어진 것입니다.
 
-| 시점 | 일어난 일 |
-|---|---|
-| 2월 말 | 미국·이스라엘의 이란 공습. 이란이 통행 금지 경고 |
-| 3월 | 사실상 폐쇄. 두바이유가 배럴당 166달러로 사상 최고 |
-| 3월 말 | 이란 의회, 해협 통행료 징수안 승인 |
-| 4월 | 미국, 유조선 대상 재보험 보증 프로그램 발표 (이후 400억달러로 확대) |
-| 4~5월 | 이란, 통행료 실제 징수 시작. 선박당 150만\~200만달러 수준 |
-| 6월 24일 | 오만과 국제해사기구(IMO)가 이란 연안을 피하는 임시 항로 개설 |
-| 7월 중순 | 트럼프 "미군이 지켜줄 테니 화물값의 20%를 내라" → IMO "법적 근거 없다" |
-| 8월 4일 | 세계 8개 선주단체, 통항료 부과 반대 공동 성명 |
-| 8월 중순 | 미국·이란 임시 합의 만료. 후속 합의 없음 |
+## 늘어난 보험료를 운임에 얹지 못한 중소 선사
 
-<figure style="margin:2.4rem 0;">
-  <img src="/images/tanker.png" alt="화물을 싣지 않아 흘수선이 높이 뜬 대형 유조선" width="1376" height="768" loading="lazy" decoding="async" style="width:100%;height:auto;" />
-  <figcaption style="font-size:.82rem;opacity:.6;margin-top:.7rem;text-align:center;">기름을 싣지 않은 유조선은 이렇게 높이 뜹니다. 지금 이 바다에서 흔한 풍경입니다. 생성형 AI로 만든 이미지입니다.</figcaption>
-</figure>
+호르무즈 해협의 위기는 한국 선사에도 직접적인 부담이 됐습니다. 전쟁이 시작될 당시 해협 안쪽 페르시아만에 있던 한국 선박은 26척, 한국인 선원은 146명이었습니다. 해양수산부가 7월 1일 발표한 현황을 보면 해협 안에 남아 있는 한국 선박은 2척, 한국인 선원은 7명이었습니다.
 
-여섯 달 동안 폭탄, 휴전, 통행료, 새 항로, 재보험, 성명이 차례로 나왔습니다. 그런데 통행량은 회복되지 않았습니다. 전 세계 선박이 내보내는 위치 신호를 모아 어디로 얼마나 실려 가는지 집계하는 해운 데이터 회사 케이플러에 따르면, 하루 통과 선박은 여전히 한 자릿수에서 십수 척 사이를 오갑니다. 전쟁 전 하루 130척과 비교하면 10분의 1 수준입니다.
+배가 해협 안에 묶여 있는 동안에도 선사의 손실은 계속 쌓였습니다. 운항을 못 하면서 수입은 끊겼지만, 연료비와 선원에게 지급해야 할 위험수당은 계속 나갔습니다. 여기에 전쟁위험보험료까지 더해졌습니다.
 
-<figure style="margin:2.2rem 0;">
-  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:.8rem;">호르무즈 해협 하루 평균 통과 선박</figcaption>
-  <div style="display:flex;align-items:center;gap:.7rem;margin:.4rem 0;">
-    <span style="flex:0 0 5.5rem;font-size:.88rem;">전쟁 전</span>
-    <span style="height:1.15rem;width:100%;max-width:100%;background:currentColor;opacity:.55;border-radius:4px;"></span>
-    <span style="font-size:.88rem;white-space:nowrap;">약 130척</span>
-  </div>
-  <div style="display:flex;align-items:center;gap:.7rem;margin:.4rem 0;">
-    <span style="flex:0 0 5.5rem;font-size:.88rem;">현재</span>
-    <span style="height:1.15rem;width:9%;background:currentColor;opacity:.55;border-radius:4px;"></span>
-    <span style="font-size:.88rem;white-space:nowrap;">10척 안팎</span>
-  </div>
-</figure>
+한국해운협회가 4월 국회의원실에 제출한 자료에 따르면 중소 선사 8곳이 보유한 선박 10척은 하루 약 5억8000만 원의 손실을 보고 있었습니다. 운항 중단으로 발생한 손실과 보험료, 선원 위험수당 등을 합친 금액입니다.
 
-무엇이 배를 멈춰 세우고 있는지가 이 글의 질문입니다.
+대형 선사와 중소 선사의 차이는 비용을 운임에 반영할 수 있느냐에서도 나타났습니다. 대형 선사는 보험료가 오르면 화물 운임에 이를 반영할 여지가 있지만, 중소 선사는 거래처가 다른 선사로 옮겨갈까 봐 운임을 올리기 어렵습니다. 보험료가 뛰어도 고객에게 비용을 넘기지 못하고 선사가 고스란히 부담하는 구조입니다.
 
-## 배는 보험이 없으면 아예 못 뜹니다
+보험 가입 자체도 어려워지자 정부가 나섰습니다. 해외 재보험사들이 보험료를 크게 올리거나 보험 인수를 거절하자 금융당국은 5월 21일 국내 손해보험사 10곳이 해협 안에서 대기하던 중소·중견 선사 선박 10척의 전쟁위험보험을 공동으로 인수하도록 했습니다. 인수 한도는 약 3000억 원이었습니다.
 
-기본 개념 하나만 알고 가면 나머지가 다 이해됩니다.
+하지만 선사들이 요구한 지원과 실제 지원 규모 사이에는 차이가 컸습니다. 해운업계가 추가경정예산에 요구한 중소 선사 지원금은 150억 원이었지만, 실제 편성된 금액은 14억 원에 그쳤습니다. 선박을 움직이지 못하는 동안 발생하는 손실을 선사들이 계속 감당해야 하는 상황이었습니다.
 
-배 한 척 값이 1000억원대입니다. 실린 기름도 수백억원어치죠. 사고가 나면 혼자 감당할 수 있는 회사가 없습니다. 그래서 화물을 맡기는 정유사도, 배 살 돈을 빌려준 은행도 "보험 없으면 안 된다"를 계약서에 못 박아 둡니다.
+## 우회로를 늘려도 한국 원유의 60% 넘게는 중동에서 온다
 
-보험이 끊기면 배를 띄우는 순간 계약 위반입니다. 선장이 아무리 갈 수 있다고 판단해도 갈 수가 없습니다.
+호르무즈 해협의 불안은 국제 유가에도 반영됐습니다. 국제 유가 기준인 브렌트유는 전쟁 전 배럴당 약 73달러에서 3월에는 119달러까지 올랐습니다. 8월 20일 기준으로도 92.9달러였습니다.
 
-**배가 어디로 갈지 정하는 건 선장이 아니라 보험사**인 셈입니다. 평소에는 이 사실이 보이지 않습니다. 보험료가 싸서 아무도 신경 쓰지 않기 때문입니다.
+원유 공급도 평소 수준을 회복하지 못했습니다. 케이플러에 따르면 임시 합의 기간 호르무즈 해협을 빠져나온 원유는 하루 평균 610만 배럴이었습니다. 2025년 평균의 약 40% 수준입니다. 평소와 비교해 공급되지 못한 원유가 약 5억5000만 배럴에 달한다는 계산입니다. 케이플러는 이런 공급 공백이 4분기 원유 시장에도 부담을 줄 것으로 내다봤습니다.
 
-## 전쟁위험보험료가 40배로 뛰었습니다
+한국 정부와 정유사들은 호르무즈 해협을 거치지 않는 수입 경로를 늘리고 있습니다. 정부는 4월 17일부터 원유운반선 10척이 사우디아라비아 서쪽 홍해 연안의 얀부항에서 원유 약 2000만 배럴을 실어 오도록 지원했습니다.
 
-<figure style="margin:2.4rem 0;">
-  <img src="/images/underwriting.png" alt="서류와 표가 널린 보험 인수 실무자의 책상" width="1376" height="768" loading="lazy" decoding="async" style="width:100%;height:auto;" />
-  <figcaption style="font-size:.82rem;opacity:.6;margin-top:.7rem;text-align:center;">해협을 막은 것은 이 책상 위에서 매주 새로 계산됩니다. 생성형 AI로 만든 이미지입니다.</figcaption>
-</figure>
+실제로 한국의 중동산 원유 의존도는 조금씩 낮아졌습니다. 한국석유공사 수입 자료를 보면 지난해 69.1%였던 중동산 원유 비중은 올해 1\~5월 62.8%로 떨어졌습니다.
 
-전쟁위험보험료는 전쟁이 벌어진 바다를 지날 때 따로 내는 돈입니다. 평소엔 배값의 0.2% 정도로 거의 형식적인 수준이었습니다.
+하지만 여전히 수입 원유의 60% 이상이 중동에서 옵니다. 우회 수입을 늘려도 호르무즈 해협의 위험을 완전히 피하기는 어렵습니다.
 
-그게 지금은 배값의 7.5~10% 수준으로 매겨집니다. 최대 40배가 오른 셈입니다.
-
-<figure style="margin:2.4rem 0;text-align:center;">
-  <div style="font-size:3.1rem;font-weight:700;line-height:1;letter-spacing:-0.02em;">40배</div>
-  <div style="font-size:.92rem;opacity:.7;margin-top:.7rem;">전쟁위험보험료율 &mdash; 평시 배값의 0.2% 에서 현재 7.5~10% 로</div>
-</figure>
-
-숫자가 커서 실감이 안 나니 우리 배 이야기로 바꿔 보겠습니다. 국적선사의 배 한 척이 호르무즈를 딱 한 번 지나면서 보험료로만 약 30억원을 냈다는 보도가 5월에 나왔습니다. 한 번 지나가는 값입니다.
-
-## 이란 통행료보다 보험료가 다섯 배 비쌉니다
-
-이란이 요구한 통행료는 선박당 150만\~200만달러, 환율을 감안하면 약 20억\~28억원입니다.
-
-같은 배가 지금 보험사에 내는 돈은 최대 1000만달러, **약 138억원**입니다.
-
-<figure style="margin:2.2rem 0;">
-  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:.8rem;">호르무즈 해협 1회 통과 비용 — 선박 1척(선가 1000억원대) 기준</figcaption>
-  <div style="display:flex;align-items:center;gap:.7rem;margin:.4rem 0;">
-    <span style="flex:0 0 7rem;font-size:.88rem;">평시 보험료</span>
-    <span style="height:1.15rem;width:2%;background:currentColor;opacity:.55;border-radius:4px;"></span>
-    <span style="font-size:.88rem;white-space:nowrap;">약 2억원</span>
-  </div>
-  <div style="display:flex;align-items:center;gap:.7rem;margin:.4rem 0;">
-    <span style="flex:0 0 7rem;font-size:.88rem;">이란 통행료</span>
-    <span style="height:1.15rem;width:20%;background:currentColor;opacity:.55;border-radius:4px;"></span>
-    <span style="font-size:.88rem;white-space:nowrap;">약 28억원</span>
-  </div>
-  <div style="display:flex;align-items:center;gap:.7rem;margin:.4rem 0;">
-    <span style="flex:0 0 7rem;font-size:.88rem;">현재 보험료</span>
-    <span style="height:1.15rem;width:100%;background:currentColor;opacity:.55;border-radius:4px;"></span>
-    <span style="font-size:.88rem;white-space:nowrap;">최대 138억원</span>
-  </div>
-</figure>
-
-이란한테 내는 돈보다 보험사에 내는 돈이 5배 가까이 비쌉니다.
-
-선사 입장에선 답이 정해져 있습니다. 이란에 통행료를 내고 그 앞을 지나느니, 보험료가 싼 남쪽 항로로 돌아가는 편이 낫습니다. 이란이 통행료를 아무리 잘 설계해도, 그 옆에 붙은 보험료가 다섯 배면 이란의 창구에는 손님이 오지 않습니다.
-
-이란이 힘으로 밀린 게 아닙니다. 가격 경쟁에서 밀린 겁니다.
-
-## "이란이 통제권을 잃었다"는 기사, 어떻게 읽어야 할까
-
-8월 중순 케이플러 데이터를 인용한 기사들이 나왔습니다. 최근 몇 주간 호르무즈를 지난 기름·가스 화물의 상당수가 이란 연안을 피해 오만 쪽으로 갔거나, 위치 신호를 끄고 지나갔다는 내용입니다. 한 달 전만 해도 그 길로 다니는 배는 거의 없었습니다.
-
-여기서 조심할 게 셋 있습니다.
-
-첫째, "이란 연안을 피했다"와 "해협이 다시 붐빈다"는 다른 얘기입니다. 앞서 봤듯 전체 통과량은 평시의 10% 안팎입니다. 분모가 10분의 1로 줄어든 상태에서 나온 비율입니다. "이란 항로 이용 400% 증가" 같은 표현이 나올 수 있는 것도 원래 숫자가 거의 0에 가까웠기 때문입니다.
-
-둘째, 신호를 끄고 지나간 배는 집계에서 빠집니다. 선박 추적 데이터는 배가 스스로 켜 둔 신호를 모은 것입니다. 끄면 안 보입니다. 오만 쪽 바다에서 배와 배 사이로 기름을 옮겨 싣는 경우도 늘어, 공식 숫자와 실제 물동량 사이에는 상당한 괴리가 있습니다.
-
-셋째, 같은 데이터로 정반대 제목이 나옵니다. 같은 케이플러 집계를 놓고 "이란이 통제권을 잃었다"는 기사와 "시장이 호르무즈를 기다리기를 그만뒀다"는 분석이 같은 주에 나왔습니다. 앞의 문장은 이란을 주어로 놓았고, 뒤의 문장은 시장을 주어로 놓았습니다. 주어를 누구로 잡느냐에 따라 같은 숫자가 승패 기사도 되고 포기 기사도 됩니다.
-
-## 보험업계의 반론
-
-여기서 제 결론에 반대되는 자료도 같이 놓겠습니다.
-
-선박보험의 값이 사실상 정해지는 곳이 런던의 로이즈 보험시장입니다. 그곳 보험사들의 모임인 로이즈시장협회(LMA)는 통행량이 줄어든 건 보험을 못 구해서가 아니라 위험하기 때문이라고 밝혔습니다. 지금도 원하면 보험은 살 수 있고, 배를 세운 건 보험사가 아니라 선주의 안전 판단이라는 겁니다.
-
-일리가 있습니다. 그래서 "보험사가 해협을 막았다"는 문장은 조금 과합니다. 더 정확히 쓰면 이렇습니다.
-
-**보험사가 문을 닫은 게 아니라, 문에 가격표를 붙였고 그 값을 못 내는 배가 멈춘 겁니다.**
-
-다만 이 정정이 앞의 구조를 무너뜨리지는 않습니다. 문을 잠그는 것과 아무도 못 낼 값을 매기는 것은 법적으로는 전혀 다른 행위지만, 배 입장에서 결과는 같습니다. 그리고 그 가격표는 누구의 선포도 거치지 않고, 어떤 표결도 없이, 매주 갱신됩니다.
-
-한 가지 더. 이 보험료는 나라별로 다릅니다. 미국·영국·이스라엘과 관련 있어 보이는 배는 같은 길에 몇 배를 더 냅니다. 어느 나라도 선포한 적 없는 차별 통행료가 런던 보험시장 계산표에는 이미 존재하는 셈입니다.
-
-## 한국에 오는 청구서
-
-| 항목 | 수치 |
-|---|---|
-| 해협 안쪽에 묶인 우리 선박·선원 | 26척 · 602명 (정부 브리핑 기준) |
-| 국적선 1회 통과 보험료 | 약 30억원 (5월 보도) |
-| 중소선사들의 하루 손실 | 약 5억8000만원 |
-| 정부 지원 예산 | 14억원 |
-
-정부도 손을 놓고 있지는 않았습니다. 해양수산부와 금융위원회는 4월 국내 손해보험사·재보험사와 만나 요율 산정과 가입 절차를 논의했고, 5월에는 해협에 묶인 중소·중견선사 선박 10척에 대해 국내 보험사들이 공동인수 방식으로 보험을 제공하기로 했습니다.
-
-다만 한계가 분명합니다. 요율 자체를 정하는 곳은 런던이기 때문입니다. 하루 5억8000만원씩 손실이 나는 판에 지원 예산은 14억원입니다. 이틀 반이면 소진되는 금액입니다.
-
-이 비용은 기름값, 전기요금, 플라스틱 제품 가격으로 옮겨옵니다. 원유값이 올라 정유사 원가가 뛰면 시차를 두고 주유소 가격에 반영되고, 석유화학 원료값이 오르면 웬만한 생활용품 가격이 따라 오릅니다. 유가가 조금 내렸는데도 주유소 가격이 안 내려간다면, 배 한 척당 138억원짜리 청구서가 아직 그 안에 들어 있기 때문입니다.
-
-## 해협 통행은 공짜라는 원칙이 흔들립니다
-
-기름값보다 오래 남을 변화가 하나 있습니다.
-
-**"국제 해협은 공짜로 지나간다"는 60년 된 원칙이 흔들리고 있습니다.** 이란은 통행료를 걷겠다고 했고, 미국도 한때 화물값의 20%를 요구했습니다. IMO는 "해협을 지난다는 이유만으로 돈을 걷을 법적 근거는 없다"고 못 박았고, 세계 8개 선주단체는 공동으로 반대 성명을 냈습니다. 규범은 아직 살아 있지만, 규범을 지키자는 성명이 나온다는 것 자체가 규범이 흔들리고 있다는 신호입니다.
-
-동시에 국가가 보험자로 돌아오고 있습니다. 보험사도 혼자 감당하기 어려운 큰 사고에 대비해 자기가 떠안은 위험의 일부를 다른 회사에 넘겨 두는 것을 재보험이라고 합니다. 미국 정부는 민간 보험사가 비워 둔 그 자리를 대신 서 주겠다며 400억달러(약 55조원) 규모의 보증 창구를 열었습니다. 흥미로운 건 그 창구에 신청자가 거의 없었다는 점입니다. 국가가 돈을 들고 나타나도, 값을 매기는 권한이 여전히 시장에 있으면 시장은 움직이지 않습니다.
-
-정리하면 이렇습니다. 이 사태에서 힘을 행사한 주체는 셋인데, 그중 둘(이란, 미국)은 선포를 했고 하나(보험시장)는 선포를 하지 않았습니다. 그리고 배를 실제로 멈춰 세운 건 선포하지 않은 쪽이었습니다.
-
-## 보험료율·통행량·통행료는 서로 다른 시점의 숫자다
-
-이 블로그의 원칙대로, 제 판단이 어디서 무너질 수 있는지도 적어 둡니다.
-
-- 인과가 반대일 수 있습니다. 보험료가 비싸서 안 간 게 아니라, 정말 위험해서 안 가고 그래서 보험료가 비싸게 매겨진 것일 수 있습니다. LMA의 주장이 정확히 이것입니다. 저는 두 방향이 서로를 강화하는 순환에 가깝다고 보지만, 어느 쪽이 먼저인지를 공개 자료만으로 확정하기는 어렵습니다.
-- 숫자의 시점이 뒤섞여 있습니다. 보험료율, 통행량, 통행료는 각각 다른 시점에 발표된 값입니다. 주 단위로 갱신되는 값을 한 표에 놓고 비교하면 실제보다 대비가 선명해 보일 수 있습니다.
-- 집계되지 않는 물동량이 얼마인지 모릅니다. 신호를 끄고 지나가거나 해상에서 옮겨 싣는 물량이 크다면, "통행량 10분의 1"이라는 전제 자체가 과장일 수 있습니다.
-
-## 해협을 막은 보험료
-
-호르무즈 해협을 막은 건 이란의 미사일도, 미국의 함대도 아니었습니다. **배값의 10%를 요구하는 보험료 청구서였습니다.**
-
-그리고 그 청구서에는 서명한 사람이 없습니다. 이란의 통행료에는 의회 표결이 있었고, 미국의 20%에는 대통령의 발언이 있었고, IMO의 반대에는 성명서가 있었습니다. 보험료에는 아무것도 없습니다. 매주 조용히 갱신되는 숫자 하나가 있을 뿐입니다.
-
-이란이 이기든 미국이 이기든 아무 합의가 안 되든, **공짜였던 바닷길이 유료가 된다는 결론은 같습니다.** 다르게 오는 건 청구서의 이름뿐입니다. 통행료로 오거나, 항로표지 부담금으로 오거나, 지금처럼 보험료로 옵니다.
-
-어느 쪽이든 마지막 청구서는 우리가 넣는 기름값으로 도착합니다.
+이번 사태로 확인된 것은 전쟁위험보험료가 비싸졌다는 사실만이 아닙니다. 정부가 재보험까지 내놓아도 선원과 선박의 안전을 보장할 수 없다면 배는 움직이지 않습니다. 한국에는 원유를 실어 나를 배가 있어도 그 배가 안전하게 지나갈 수 있는 바닷길이 필요합니다. 호르무즈 해협의 위기가 길어질수록 보험료보다 더 근본적인 과제는 원유 수입 경로를 얼마나 안정적으로 확보할 수 있느냐입니다.
