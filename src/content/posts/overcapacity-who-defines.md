@@ -4,8 +4,8 @@ description: 적자를 보며 헐값에 밀어내는 공장이라면 쉬지 않�
 pubDate: 2026-08-26
 section: 산업
 tags: ['판단하는 법', '구조 읽기']
-cover: '/images/warehouse-surplus.png'
-coverAlt: '상자와 컨테이너가 높이 쌓인 물류 창고. 생성형 AI로 만든 이미지입니다.'
+cover: '/images/linecheckhands.png'
+coverAlt: '2026년 한국의 자동차 부품 공장에서 장갑 낀 두 손이 가동 중인 생산 라인의 금속 부품을 집어 살펴보는 모습. 생성형 AI로 만든 이미지입니다.'
 references:
   - title: 'Initiation of Section 301 Investigations: Acts, Policies, and Practices of Certain Economies Relating to Structural Excess Capacity and Production in Manufacturing Sectors'
     url: 'https://www.federalregister.gov/documents/2026/03/17/2026-05214/initiation-of-section-301-investigations-acts-policies-and-practices-of-certain-economies-relating'
@@ -93,10 +93,8 @@ references:
 
 흑자를 과잉의 근거로 쓰는 방식은 같은 무렵 유럽에서도 논란이 됐습니다. 유럽연합 집행위원회는 올해 5월 과잉생산을 이유로 중국 기업의 역내 시장 진출을 제한하는 제도의 초안을 마련했습니다. 중국 상무부 허야둥 대변인은 5월 21일 이를 두고, 무역흑자를 과잉생산이라고 부른다면 유럽연합의 자동차·의약품·와인·화장품 수출도 과잉생산이냐고 되물었습니다. 흑자만으로 재면 공장을 다 돌리는 수출국도 과잉생산국 명단에 오를 수 있습니다.
 
-<figure style="margin:2.4rem 0;">
-  <img src="/images/port-export.png" alt="컨테이너선이 접안한 항만의 하역 부두" width="1376" height="768" loading="lazy" decoding="async" style="width:100%;height:auto;" />
-  <figcaption style="font-size:.82rem;opacity:.6;margin-top:.7rem;text-align:center;">컨테이너선이 접안한 항만 부두. 생성형 AI로 만든 이미지입니다.</figcaption>
-</figure>
+![2026년 부산항 컨테이너 부두에서 크레인이 대형 컨테이너선에 수출 화물을 싣는 모습](/images/busanloading.png)
+*2026년 부산항 컨테이너 부두에서 크레인이 대형 컨테이너선에 수출 화물을 싣는 모습. 생성형 AI로 만든 이미지입니다.*
 
 ## 대법원 판결 뒤에 시작된 301조 조사
 
