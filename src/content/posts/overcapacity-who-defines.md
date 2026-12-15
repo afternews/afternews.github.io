@@ -1,177 +1,117 @@
 ---
-title: "과잉생산은 누가 정하나"
-description: 중국은 세계 제조업 생산의 30%를 만들고 13%를 소비합니다. 이 격차 하나가 과잉생산 판정의 근거로 쓰이는데, 무엇 대비 과잉인지는 어느 문서에도 적혀 있지 않습니다. 과잉생산은 형용사가 아니라 처분의 요건입니다.
+title: "미국이 한국을 「과잉생산」으로 조사하며 들이댄 것은 공장 가동률이 아니었다"
+description: 적자를 보며 헐값에 밀어내는 공장이라면 쉬지 않고 돌아가도 과잉생산이 맞습니다. 하지만 미국이 한국을 조사하며 내민 공고에는 보조금도, 적자를 버티는 공장도 적혀 있지 않았습니다.
 pubDate: 2026-08-26
 section: 산업
 tags: ['판단하는 법', '구조 읽기']
 cover: '/images/warehouse-surplus.png'
-coverAlt: '컨테이너와 상자가 끝없이 쌓인 창고 — 만든 것이 쓰이지 않으면 어딘가에 쌓입니다. 생성형 AI로 만든 이미지입니다.'
+coverAlt: '상자와 컨테이너가 높이 쌓인 물류 창고. 생성형 AI로 만든 이미지입니다.'
 references:
-  - title: 'China threatens retaliation over new EU tool to curb Chinese ‘overcapacity’'
-    url: 'https://euobserver.com/218003/china-threatens-retaliation-over-new-eu-tool-to-curb-chinese-overcapacity/'
-    source: EUobserver
-    date: 2026-05-21
+  - title: 'Initiation of Section 301 Investigations: Acts, Policies, and Practices of Certain Economies Relating to Structural Excess Capacity and Production in Manufacturing Sectors'
+    url: 'https://www.federalregister.gov/documents/2026/03/17/2026-05214/initiation-of-section-301-investigations-acts-policies-and-practices-of-certain-economies-relating'
+    source: 미국 연방관보
+    date: 2026-03-17
   - title: 'USTR Initiates Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors'
     url: 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/ustr-initiates-section-301-investigations-relating-structural-excess-capacity-and-production'
     source: 미국 무역대표부(USTR)
-    date: 2026-03-17
-  - title: 'Initiation of Section 301 Investigations (연방관보 고시)'
-    url: 'https://www.federalregister.gov/documents/2026/03/17/2026-05214/initiation-of-section-301-investigations-acts-policies-and-practices-of-certain-economies-relating'
-    source: Federal Register
-    date: 2026-03-17
-  - title: 'USTR initiates Section 301 investigations of 16 US trade partners targeting industrial excess capacity'
-    url: 'https://www.whitecase.com/insight-alert/ustr-initiates-section-301-investigations-16-us-trade-partners-targeting-industrial'
-    source: White & Case
-  - title: 'Industrial overcapacities, with a focus on China'
-    url: 'https://www.europarl.europa.eu/RegData/etudes/STUD/2026/783610/EXPO_STU(2026)783610_EN.pdf'
-    source: 유럽의회 연구서비스
-  - title: 'EU Commission to develop diversification instrument, von der Leyen says'
-    url: 'https://www.euronews.com/my-europe/2026/06/19/eu-commission-to-develop-diversification-instrument-von-der-leyen-says'
-    source: Euronews
-    date: 2026-06-19
-  - title: 'More Section 301 Tariffs Are Coming. What Should Businesses Do to Prepare?'
-    url: 'https://www.hklaw.com/en/news/intheheadlines/2026/08/more-section-301-tariffs-are-coming-what-should-businesses-do'
-    source: Holland & Knight
+    date: 2026-03-11
+  - title: '美 무역대표부, 과잉생산 관련 무역법 제301조 조사 개시'
+    url: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171587/view'
+    source: 산업통상부
+    date: 2026-03-12
+  - title: '한국 수출 빅4에 조선 콕 집은 美…기업들 “투자 노력 배신당해”'
+    url: 'https://m.seoul.co.kr/news/2026/03/12/20260312500268'
+    source: 서울신문
+    date: 2026-03-12
+  - title: '美 과잉생산·강제노동 무역법 301조 조사로 보복 예상'
+    url: 'https://mobile.newsis.com/view/NISX20260312_0003545525'
+    source: 뉴시스
+    date: 2026-03-12
+  - title: 'USTR, 과잉생산 관련 한국 등 16개 경제주체 조사'
+    url: 'https://mobile.newsis.com/view/NISX20260506_0003617592'
+    source: 뉴시스
+    date: 2026-05-06
+  - title: 'China threatens retaliation over new EU tool to curb Chinese overcapacity'
+    url: 'https://euobserver.com/218003/china-threatens-retaliation-over-new-eu-tool-to-curb-chinese-overcapacity/'
+    source: EUobserver
+    date: 2026-05-21
+  - title: '‘美 301조 관세’ 한숨 돌렸지만…한국 기업들, 최종 관세 촉각'
+    url: 'https://m.seoul.co.kr/news/2026/07/24/20260724500258'
+    source: 서울신문
+    date: 2026-07-24
+  - title: 'Current and Forthcoming Section 301 Trade Actions by the Trump Administration'
+    url: 'https://www.cov.com/en/news-and-insights/insights/2026/08/current-and-forthcoming-section-301-trade-actions-by-the-trump-administration'
+    source: Covington & Burling
+    date: 2026-08-10
+  - title: '“석유화학산업 구조개편” 민관이 함께 본격 시동'
+    url: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170824/view'
+    source: 산업통상자원부
+    date: 2025-08-20
+  - title: '롯데케미칼 81%→ 64.4%로 급락'
+    url: 'https://www.segye.com/newsView/20250817507771'
+    source: 세계일보
+    date: 2025-08-17
 ---
 
-중국은 세계 제조업 생산의 30%를 만들고, 세계 소비의 13%를 차지합니다. 이 격차 하나가 과잉생산 판정의 근거로 쓰입니다. 무엇 대비 과잉인지는 어디에도 적혀 있지 않습니다.
+미국 정부가 올해 3월 한국을 「과잉생산」 조사 대상에 올렸습니다.
 
-과잉생산은 형용사가 아닙니다. 처분의 요건입니다. 어떤 나라의 어떤 산업이 ‘과잉’이라고 판정되면 그 나라 물건에 세금이 붙습니다. 영어로는 overcapacity 또는 excess capacity라고 씁니다.
+한국에 공장이 남아돌아 놀고 있거나, 정부 돈으로 적자를 메우며 버티는 공장이 있다는 뜻일까요? 미국이 근거로 내민 숫자는 한국이 2024년 미국과 거래해 남긴 흑자 560억 달러였습니다.
 
-근거로 실제 쓰이는 값은 만드는 몫과 쓰는 몫의 차이입니다. 그 차이가 얼마를 넘으면 과잉인지는 정해져 있지 않습니다. 정의가 비어 있는 단어가 관세의 법적 근거로 쓰이고 있습니다.
+가게에 빗대면, 물건을 만들어 다 팔아 치운 가게에 가장 큰 거래처 동네의 관리사무소(미국 정부)가 물건을 너무 많이 만든다며 웃돈(관세)을 붙이겠다고 나선 셈입니다. 웃돈은 물건을 들여오는 상인(미국 수입업자)이 내지만, 값이 오르면 손님이 덜 사고 가게는 주문을 잃습니다.
 
-## 근거가 되는 숫자는 하나뿐입니다
+지금 자동차·철강처럼 따로 관세가 매겨진 품목을 뺀 한국산 물건에는 12.5%의 관세가 붙습니다. 이 조사의 결론에 따라 그 세율은 15%까지 오를 수 있습니다. 미국에서 값이 오른 한국산 물건이 덜 팔리면, 그 부담은 한국 수출 기업과 거기서 일하는 사람들에게 돌아옵니다.
 
-<figure style="margin:2.4rem 0;">
-  <img src="/images/factory-production.png" alt="생산 설비가 늘어선 공장 내부" width="1376" height="768" loading="lazy" decoding="async" style="width:100%;height:auto;" />
-  <figcaption style="font-size:.82rem;opacity:.6;margin-top:.7rem;text-align:center;">세계 제조업 생산의 30%가 한 나라에서 나옵니다. 생성형 AI로 만든 이미지입니다.</figcaption>
-</figure>
+미국은 한국의 무엇을 보고 과잉이라고 했을까요?
 
-유럽연합 집행위원회가 중국의 과잉생산을 말할 때 드는 숫자는 사실상 하나입니다.
+## 과잉생산을 판단하는 세 가지 숫자
 
-<figure style="margin:2.4rem 0;">
-  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:1rem;">중국이 세계에서 차지하는 비중 (EU 집행위 인용 기준)</figcaption>
-  <div style="margin:.7rem 0;"><div style="display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:.3rem;"><span>제조업 생산</span><span>30%</span></div><div style="height:.8rem;"><span style="display:block;height:100%;width:100%;background:currentColor;opacity:.6;border-radius:4px;"></span></div></div>
-  <div style="margin:.7rem 0;"><div style="display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:.3rem;"><span>소비</span><span>13%</span></div><div style="height:.8rem;"><span style="display:block;height:100%;width:43%;background:currentColor;opacity:.6;border-radius:4px;"></span></div></div>
-</figure>
+과잉생산인지 따질 때 보는 숫자는 크게 셋입니다.
 
-논리는 단순합니다. 만드는 몫이 쓰는 몫보다 훨씬 크니, 그 차이만큼은 남아서 밖으로 나간다. 그 흘러나온 물량이 상대국 공장을 무너뜨린다. 그러므로 막아야 한다.
+1. 가동률: 공장 기계를 얼마나 돌리는가. 기계가 많이 놀수록 설비가 남는다는 뜻입니다.
+2. 보조금: 정부 돈이 들어가 남는 설비를 유지시키는가.
+3. 적자 생산: 손해를 보면서도 계속 만들어 헐값에 내놓는가. 이 경우 기계가 쉬지 않고 돌아가도 과잉생산이라고 볼 수 있습니다.
 
-직관적입니다. 그런데 이 논리에는 말해지지 않은 전제가 하나 들어 있습니다. **한 나라의 생산은 그 나라의 소비와 비슷해야 정상이라는 전제**입니다.
+미국 무역대표부(USTR)는 3월 11일 조사를 시작하고, 엿새 뒤 미국 정부의 공식 고시인 연방관보에 공고를 냈습니다. 공고에는 구조적 과잉생산의 정의가 따로 없습니다. 정부 지원 덕분에 놀고 있으면서도 문을 닫지 않는 생산설비를 흔히 그렇게 부른다고만 적었습니다. 공장이 정상적으로 돌아간다고 보는 가동률은 업종마다 80% 안팎으로 들었지만, 몇 %부터 과잉인지 기준은 정하지 않았습니다.
 
-그 전제를 그대로 받아들이면 어떻게 되는지, 중국 상무부가 정확히 짚었습니다.
+무역대표부는 공고에서 과잉설비가 생산 과잉과 크고 지속적인 무역흑자로 이어진다고도 적었습니다. 흑자를 과잉설비의 결과로 본 것입니다. 그렇다면 한국이 과잉이라는 근거로는 흑자와 함께 그 원인인 가동률·보조금·적자 생산 가운데 무엇이 나와야 합니다.
 
-## 중국의 반박은 생각보다 날카롭습니다
+한국 단락에 나온 것은 흑자였습니다. 2024년 한국이 전 세계를 상대로 낸 상품 무역흑자는 520억 달러였는데, 미국 한 나라와의 거래에서 낸 흑자가 이보다 많았습니다. 다른 나라와 거래하며 본 적자를 미국에서 낸 흑자로 메우고도 남았다는 뜻입니다. 공고는 그 흑자를 낸 주력 업종으로 전자장비, 자동차와 부품, 기계, 철강, 선박을 꼽았지만, 이 업종들의 가동률·보조금·적자 생산 숫자는 적지 않았습니다.
 
-2026년 5월 21일, 중국 상무부 허야둥 대변인이 EU의 새 규제 수단을 두고 이렇게 말했습니다.
+한국에도 가동률로 보면 설비가 남는 업종이 있기는 합니다. 중국발 공급과잉으로 제품값이 떨어진 석유화학입니다. 지난해 상반기 주요 석유화학 회사 여러 곳의 가동률은 60%대까지 떨어져, 업계가 이익을 내려면 통상 돌려야 한다고 보는 70~80%에 못 미쳤습니다. 정부와 기업은 지난해 8월 국내 석유화학 설비의 18%에서 25%를 줄이기로 했습니다. 정작 이 업종은 공고의 주력 업종 목록에 없고, 한국 정부도 설비를 줄일 필요를 인정했다는 한 문장으로만 나옵니다.
 
-> "무역흑자를 ‘과잉생산’이라고 부른다면, EU의 자동차·의약품·와인·화장품 수출도 과잉생산이라고 불러야 하는가."
+## 한국·일본·유럽연합, 공고가 댄 근거의 차이
 
-그냥 받아치는 말로 보기는 어렵습니다. 앞의 전제를 그대로 적용한 결과를 보여 주는 문장입니다.
+같은 공고 안에서도 나라마다 댄 근거가 다릅니다.
 
-독일은 자국에서 소비하는 것보다 훨씬 많은 자동차를 만듭니다. 프랑스는 마시는 것보다 훨씬 많은 와인을 만듭니다. 스위스는 삼키는 것보다 훨씬 많은 의약품을 만듭니다. 그리고 한국은 국내에서 쓰는 것과 비교가 안 되는 양의 반도체와 배를 만듭니다.
+| 조사 대상 | 미국과의 상품 무역흑자(2024년) | 함께 든 공장 쪽 숫자 |
+|---|---|---|
+| 한국 | 560억 달러 | 없음 |
+| 일본 | 570억 달러 | 적자 생산(적자인데도 영업을 이어 가는 회사의 비율) |
+| 유럽연합 | 2370억 달러 | 가동률(화학 업종 72.7%, 올해 1월) |
 
-생산과 소비의 격차를 과잉의 정의로 삼으면, **무역으로 먹고사는 나라는 전부 과잉생산국**이 됩니다. 그건 정의가 아니라 무역 그 자체의 설명입니다.
+일본은 2024년 전체 상품 무역에서는 360억 달러가량 적자였는데도 명단에 올랐습니다. 공고는 일본의 대미 흑자가 대부분 자동차에서 나왔다고 하면서, 이른바 좀비 기업의 비율을 적자 생산의 근거로 함께 실었습니다. 유럽연합에는 화학 업종 가동률이 낮다는 숫자를 붙였습니다. 세 곳에 공통으로 나오는 숫자는 대미 흑자 하나이고, 한국에는 숫자로 그 흑자만 있었습니다.
 
-## 그렇다면 ‘과잉’의 분모는 무엇이어야 하나
-
-여기서 문제가 분명해집니다. 과잉이라는 판정은 무엇으로 나누느냐에 전적으로 달려 있는데, 후보가 여럿이고 각각 다른 답을 냅니다.
-
-| 무엇 대비 과잉인가 | 이 기준을 쓰면 |
-|---|---|
-| 자국 소비 | 수출로 먹고사는 나라는 전부 과잉. 한국·독일·일본이 모두 걸림 |
-| 세계 수요 | 판정하는 쪽이 세계 수요를 알고 있어야 함. 실제로는 아무도 모름 |
-| 설비 가동률 | 기업 내부 지표라 외부에서 검증 불가. 산업마다 정상 가동률도 다름 |
-| 상대국 산업 피해 | 과잉인지가 아니라 내가 아픈지가 기준이 됨 |
-
-맨 아랫줄이 실제로 쓰이는 기준에 가장 가깝습니다. 그리고 그건 상대의 상태가 아니라 나의 상태를 재는 자입니다.
-
-이 지점을 조금 오래 들여다볼 필요가 있다고 생각합니다. 우리는 ‘과잉생산’을 상대 나라의 속성처럼 이야기하지만, 실제 판정은 판정하는 쪽의 피해에서 출발합니다. 같은 수출량이라도 상대가 버티면 과잉이 아니고, 상대가 무너지면 과잉이 됩니다.
-
-## 정의가 비어 있는 건 결함이 아닙니다
-
-여기서 자연스럽게 나오는 반응은 "그럼 정의를 제대로 만들어야지"입니다.
-
-저는 정의가 없는 게 **실수가 아니라 설계**에 가깝다고 봅니다.
-
-정의가 엄밀하면 요건을 충족하는 경우에만 쓸 수 있습니다. 정의가 느슨하면 필요할 때 쓸 수 있습니다. 통상 수단으로서 어느 쪽이 유용한지는 분명합니다.
-
-그리고 이 추론을 검증할 수 있는 사실이 하나 있습니다.
-
-## 미국은 이 잣대를 16개 나라에 들이댔습니다
-
-2026년 3월 17일, 미국 무역대표부(USTR)가 ‘구조적 과잉설비 및 생산(structural excess capacity and production)’을 이유로 통상법 301조 조사를 개시했습니다. 301조는 다른 나라의 무역 관행이 미국 기업에 부당한 손해를 준다고 미국이 판단하면, 세계무역기구의 판정을 기다리지 않고 미국이 자기 법만으로 조사해 곧바로 관세를 매길 수 있게 한 조항입니다. 조사 대상에 올랐다는 것은 관세를 맞을 수 있는 줄에 섰다는 뜻입니다.
-
-대상은 중국 하나로 그치지 않습니다. **16개 경제권입니다.**
-
-<figure style="margin:2.4rem 0;">
-  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:1rem;">미국 301조 과잉설비 조사 대상 16개 경제권 (2026년 3월)</figcaption>
-  <div style="display:flex;flex-wrap:wrap;gap:.5rem;">
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">중국</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">유럽연합</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">일본</span>
-    <span style="border-radius:999px;padding:.3rem .9rem;font-size:.88rem;font-weight:700;background:var(--ink);color:var(--paper);">한국</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">대만</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">인도</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">멕시코</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">베트남</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">싱가포르</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">스위스</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">노르웨이</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">인도네시아</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">말레이시아</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">태국</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">캄보디아</span>
-    <span style="border:1px solid currentColor;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;opacity:.75;">방글라데시</span>
-  </div>
-</figure>
-
-이 목록을 천천히 읽어 보시길 권합니다. 유럽연합이 들어 있습니다. 일본이 들어 있습니다. 스위스와 노르웨이가 들어 있습니다.
-
-중국을 겨냥해 만들어진 개념이라면 이 목록은 성립하지 않습니다. 같은 이름의 잣대를 열여섯 곳에 동시에 댄다는 건, 그 잣대가 특정 나라의 문제를 가리키는 말이 아니라 아무 데나 댈 수 있는 자라는 뜻입니다.
-
-조사 업종은 20개입니다. 알루미늄, 자동차, 배터리, 시멘트, 화학, 전자, 유리, 공작기계, 기계, 비철금속, 종이, 플라스틱, 가공식품, 로봇, 위성, 반도체, 선박, 태양광 모듈, 철강, 운송장비.
-
-한국의 주력 산업이 거의 다 들어 있습니다.
-
-## 과잉생산을 규제하려는 EU가 같은 조사를 받습니다
-
-정리하면 구조는 이렇게 되어 있습니다.
-
-EU는 중국에 이 잣대를 대려 하고 있습니다. 과잉생산 대응 수단이 5월 말 집행위원단 논의 안건으로 올랐고, 6월에는 공급처를 여러 곳으로 분산시키는 별도의 ‘다변화 수단’을 만들겠다는 발언이 나왔습니다.
-
-그리고 그 EU가 미국의 같은 조사를 받고 있습니다. 3월에 개시된 16개 대상 목록에 EU가 들어 있습니다.
-
-**규제하는 쪽과 조사받는 쪽이 같습니다.** 이건 모순이 아니라, 이 단어가 어떤 물건인지를 보여 주는 장면입니다. 상대에게 쓸 때는 상대의 결함을 가리키는 말이고, 나에게 쓰일 때는 부당한 잣대가 됩니다. 그렇게 양쪽으로 쓸 수 있어야 도구로서 쓸모가 있습니다.
-
-미국의 조사는 7월 말 완료가 목표였지만 아직 결론이 나오지 않았습니다. 통상 전문 로펌들은 8월 들어 "추가 301조 관세는 온다"는 전제로 기업 대응을 안내하고 있습니다.
+흑자를 과잉의 근거로 쓰는 방식은 같은 무렵 유럽에서도 논란이 됐습니다. 유럽연합 집행위원회는 올해 5월 과잉생산을 이유로 중국 기업의 역내 시장 진출을 제한하는 제도의 초안을 마련했습니다. 중국 상무부 허야둥 대변인은 5월 21일 이를 두고, 무역흑자를 과잉생산이라고 부른다면 유럽연합의 자동차·의약품·와인·화장품 수출도 과잉생산이냐고 되물었습니다. 흑자만으로 재면 공장을 다 돌리는 수출국도 과잉생산국 명단에 오를 수 있습니다.
 
 <figure style="margin:2.4rem 0;">
   <img src="/images/port-export.png" alt="컨테이너선이 접안한 항만의 하역 부두" width="1376" height="768" loading="lazy" decoding="async" style="width:100%;height:auto;" />
-  <figcaption style="font-size:.82rem;opacity:.6;margin-top:.7rem;text-align:center;">쌓인 물량은 항구를 통해 국경을 넘습니다. 생성형 AI로 만든 이미지입니다.</figcaption>
+  <figcaption style="font-size:.82rem;opacity:.6;margin-top:.7rem;text-align:center;">컨테이너선이 접안한 항만 부두. 생성형 AI로 만든 이미지입니다.</figcaption>
 </figure>
 
-## 과잉생산의 정의는 판정 문서에서 굳어집니다
+## 대법원 판결 뒤에 시작된 301조 조사
 
-이 단어가 앞으로 몇 년 통상 질서를 좌우한다면, 뉴스에서 봐야 할 건 누가 누구를 때렸는지가 아니라 정의가 어디로 굳어지는가라고 생각합니다.
+이 조사가 시작된 무렵 미국 관세에는 큰 변화가 있었습니다. 올해 2월 미국 연방대법원은 트럼프 행정부가 비상사태 때 쓰는 대통령 권한을 내세워 나라마다 매긴 상호관세를 무효로 판결했습니다. 행정부는 곧바로 150일 동안만 쓸 수 있는 임시 조항을 근거로 모든 나라에 10% 관세를 매겼습니다.
 
-구체적으로는 이런 것들입니다.
+3월에는 무역법 301조에 따른 조사 두 건이 시작됐습니다. 301조는 다른 나라의 정책이 미국 상거래에 부담을 준다고 판단하면 무역대표부가 스스로 조사해 관세를 매길 수 있게 한 조항입니다. 한 건은 60개국이 강제노동으로 만든 물건의 수입을 제대로 막고 있는지 따지는 조사이고, 다른 한 건이 이 과잉생산 조사입니다.
 
-- 판정 근거로 어떤 숫자가 제시되는가. 생산-소비 격차인가, 가동률인가, 상대국 산업 피해인가. 문서에 적히는 순간 그게 사실상의 정의가 됩니다.
-- 면제와 예외가 어떻게 설계되는가. 규칙의 진짜 성격은 예외 조항에 드러납니다.
-- 적용 대상이 계속 늘어나는가. 16개에서 더 늘어난다면 이 잣대는 중국 대응 수단이 아니라 상시 통상 도구로 자리잡는 중이라는 뜻입니다.
+강제노동 조사가 먼저 끝났습니다. 임시 관세가 끝난 7월 24일부터 미국은 이 조사를 근거로 한국산 물건에 기존 관세를 포함해 12.5%가 되도록 관세를 매겼습니다. 과잉생산 조사는 8월 26일 현재 결론이 나오지 않았습니다. 미국의 한 법률회사는 판정이 머지않았다고 보면서, 두 조사의 관세를 합쳐도 최근 무역 협상에서 합의한 세율을 넘지 않을 것이라고 분석했습니다. 한국과 미국은 지난해 협상에서 한국산 물건의 상호관세를 15%로 정했습니다.
 
-## 16개국 조사 개시는 관세를 매긴다는 판정이 아니다
+조사의 목적을 두고는 설명이 엇갈립니다. 무역대표부는 외국에 남아도는 설비 때문에 미국이 공장과 공급망을 다시 들여오기 어렵다고 말합니다. 한국 정부는 무효가 된 상호관세 수준을 되살리려는 절차로 봅니다. 여한구 통상교섭본부장은 조사 개시 다음 날 「미국의 301조 조사는 기존 상호관세 수준으로 복원하는 걸 목표로 하고 있다」고 말했고, 국내 보도에서도 같은 해석이 많았습니다.
 
-- 정의가 없다는 것과 근거가 없다는 것은 다릅니다. 이 글은 ‘과잉생산’에 합의된 정의가 없다는 점에 집중했습니다. 그렇다고 각국의 문제 제기에 근거가 없다는 뜻은 아닙니다. 특정 산업에서 설비가 수요를 크게 웃도는 상황은 실제로 관측되고, 그로 인한 피해도 실재합니다.
-- 의도를 단정할 수 없습니다. 저는 정의가 느슨한 것이 ‘설계에 가깝다’고 썼습니다. 다만 이건 결과로부터 끌어낸 추론이고, 누군가 그렇게 의도했다는 증거를 확인하지는 못했습니다. 새로운 현상을 다루는 개념이 초기에 흐릿한 것은 흔한 일이기도 합니다.
-- 16개국 조사는 다른 설명도 가능합니다. 저는 이걸 ‘잣대의 범용화’로 읽었지만, 중국을 직접 겨냥하면 생기는 외교적 부담을 피하려고 대상을 넓게 잡은 것일 수도 있습니다. 그 경우 실질은 여전히 중국 대응입니다.
-- 조사 개시와 관세 부과는 다릅니다. 16개국이 조사 대상에 올랐다고 16개국에 관세가 붙지는 않습니다. 아직 판정 전입니다.
+5월 초 미국에서 열린 공청회에서 한국 정부는 남는 설비는 기업들이 스스로 줄이고 있고 정부는 법과 제도로 이를 돕고 있다고 반박했습니다. 미국을 상대로 낸 흑자에 대해서는 두 나라 산업이 서로 필요한 것을 주고받는 관계라 생길 수밖에 없는 면이 있다고 설명했습니다.
 
-## 내가 얼마나 아픈지를 재는 말
+## 다음 「과잉생산」 뉴스에서 먼저 볼 것
 
-‘과잉생산’은 상대가 얼마나 만드는지를 재는 말처럼 보이지만, 실제로는 **내가 얼마나 아픈지를 재는 말**에 가깝습니다.
+판정문의 한국 단락에 가동률·보조금·적자 생산 숫자가 새로 나오면, 무역대표부의 설명대로 설비를 따진 조사라고 볼 근거가 생깁니다. 3월 공고처럼 흑자만 나온다면, 한국이 석유화학 설비를 얼마나 줄이든 한국산 물건에 붙는 관세는 흑자와 협상 세율로 정해집니다.
 
-그래서 이 단어의 쓸모는 뜻이 분명해지는 순간 사라집니다. 열여섯 곳에 동시에 댈 수 있는 자여야 도구가 되기 때문입니다.
-
-그리고 그 자를 든 쪽에는 지금, **그 자로 재이고 있는 나라들이 함께 서 있습니다.**
+다른 나라를 두고 「과잉생산」이라는 말이 나오는 뉴스도 같은 순서로 읽을 수 있습니다. 가동률·보조금·적자 생산 가운데 무엇이 근거로 나왔는지 먼저 보고, 두 나라 사이의 무역흑자만 나온다면 그 말이 공장의 사정보다 무역 수지를 가리킨다고 보면 됩니다. 적어도 이번 미국 조사에서 과잉생산은 한국 공장의 실제 사정을 가리키는 말이라기보다, 흑자에 관세를 매길 때 붙은 이름표에 가까웠습니다.
