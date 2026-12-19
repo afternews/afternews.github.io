@@ -1,6 +1,6 @@
 ---
-title: "삼성전자·SK하이닉스가 반도체 시총 대부분인데, ETF는 왜 절반만 담을까"
-description: 삼성전자·SK하이닉스는 반도체 상위 열 곳 시가총액의 93%를 차지하지만 가장 큰 반도체 ETF에는 절반만 담깁니다. 주가가 올라 비중이 25%를 넘은 회사는 4월과 10월마다 넘친 만큼 팔리고, 그 돈으로 ETF는 나머지 종목을 더 삽니다.
+title: "200곳에 나눠 투자한 100만 원… 62만 원은 삼성전자·SK하이닉스로 갔다"
+description: 주식을 직접 하지 않아도 퇴직연금과 국민연금으로 모은 돈이 두 회사에 들어가 있을 수 있습니다. 여러 회사에 나눠 투자한다는 상품도 이름만 믿으면 내 돈이 어디에 몰려 있는지 놓치기 쉽습니다.
 pubDate: 2026-10-06
 section: 경제
 tags: ['구조 읽기', '판단하는 법']
@@ -11,203 +11,135 @@ references:
     url: 'https://m.sedaily.com/article/20098193'
     source: '서울경제'
     date: '2026-10-05'
-  - title: '19 trillion won semiconductor ETF rebalancing to jolt chip suppliers'
-    url: 'https://en.sedaily.com/finance/2026/10/06/19-trillion-won-semiconductor-etf-rebalancing-to-jolt-chip'
-    source: 'Seoul Economic Daily'
-    date: '2026-10-06'
-  - title: 'FnGuide 반도체 TOP10 지수 개요'
-    url: 'https://www.fnindex.co.kr/overview/detail/I/FI00.WLT.MSE'
-    source: 'FnGuide'
-    date: '2026-10-06'
   - title: 'TIGER 반도체TOP10 상품 정보'
     url: 'https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7396500001'
     source: '미래에셋자산운용'
     date: '2026-10-02'
-  - title: 'SOL AI반도체TOP2플러스 상품 정보'
-    url: 'https://www.soletf.com/ko/fund/etf/summary/211106'
-    source: '신한자산운용'
-    date: '2026-10-04'
-  - title: '약속의 8일, 증시 충격 주의…23兆 ETF 확 바뀐다'
-    url: 'https://www.hankyung.com/article/202610020399i'
-    source: '한국경제'
-    date: '2026-10-05'
-  - title: 'KRX 반도체지수 정기변경, SK하이닉스·삼성전자 비중 20%로 제한'
-    url: 'https://www.hankyung.com/article/2026090819791'
-    source: '한국경제'
-    date: '2026-09-08'
-  - title: '삼성닉스에 1.4조 매물 나온다…KRX 리밸런싱 주의보'
-    url: 'https://www.heraldk.com/article/2026090802401484169'
-    source: '헤럴드경제'
-    date: '2026-09-08'
-  - title: '삼성전자·SK하이닉스 1.4조 ETF 매물에도…"대형주 영향 제한적"'
-    url: 'https://www.newspim.com/news/view/20260909001000'
-    source: '뉴스핌'
-    date: '2026-09-09'
-  - title: '미래에셋 TIGER 반도체TOP10 연초 이후 개인 순매수 1조원 돌파'
-    url: 'https://magazine.hankyung.com/money/article/202603035258c'
-    source: '한경매거진'
-    date: '2026-03-03'
-  - title: '법제처 문턱도 넘었다…단일종목 2배 ETF 본격 시동'
-    url: 'https://www.hankyung.com/article/2026041534171'
-    source: '한국경제'
-    date: '2026-04-15'
-  - title: '[레버리지 ETF 역설] ② 분산투자 규제 풀어 단일종목 허용'
-    url: 'https://www.newspim.com/news/view/20260922000390'
-    source: '뉴스핌'
-    date: '2026-09-22'
-  - title: 'SK스퀘어 하이닉스 지분 20% 사수 대작전'
-    url: 'https://v.daum.net/v/20260713000210966'
-    source: '한국금융신문'
-    date: '2026-07-13'
+  - title: 'FnGuide 반도체 TOP10 지수 산출 방법(종목 선정일·개편 일정)'
+    url: 'http://download.kiwoom.com/web/KiwoomEtnRuleBook12.pdf'
+    source: '키움증권(FnGuide 지수 방법론)'
+  - title: 'SK증권 「SK스퀘어, 하이닉스 자사주 소각에 지분율 상승⋯주주환원 기대 확대」'
+    url: 'https://www.etoday.co.kr/news/view/2630630'
+    source: '이투데이'
+    date: '2026-09-30'
+  - title: 'TIGER 반도체TOP10 구성 종목'
+    url: 'https://www.funetf.co.kr/product/etf/view/KR7396500001'
+    source: 'FunETF'
+    date: '2026-10-02'
+  - title: '코스피200 ETF 비교, 6종 비용과 구조'
+    url: 'https://onedayecon.com/kospi200-etf-comparison/'
+    source: '1일 1경제 연구소(FunETF 9월 23일 자료 정리)'
+    date: '2026-09-29'
+  - title: 'ETF도 반도체 의존…조정때마다 가격 출렁'
+    url: 'https://www.fnnews.com/news/202606241811588053'
+    source: '파이낸셜뉴스'
+    date: '2026-06-24'
+  - title: '삼성전기, ETF 한도 꽉 찼다...내일부터 수급 경계'
+    url: 'https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202606100345'
+    source: '한국경제TV'
+    date: '2026-06-10'
+  - title: '삼성전자 「시총 30%캡」 사라진다'
+    url: 'https://www.hankookilbo.com/news/article/202004021108345149'
+    source: '한국일보'
+    date: '2020-04-02'
+  - title: '삼성전자 시총, 코스피200 30% 초과 가능해진다'
+    url: 'https://signal.sedaily.com/article/12670625'
+    source: '서울경제 시그널'
+    date: '2020-04-28'
+  - title: '거래소, 삼성전자 「시총 30% 상한제」 적용 안 한다'
+    url: 'https://www.etoday.co.kr/news/view/1879020'
+    source: '이투데이'
+    date: '2020-04-02'
   - title: '삼전닉스 비중 사상 첫 50% 돌파'
     url: 'https://www.heraldk.com/article/2026052801400068198'
     source: '헤럴드경제'
     date: '2026-05-28'
+  - title: 'KRX 반도체지수 정기변경, SK하이닉스·삼성전자 비중 20%로 제한'
+    url: 'https://www.hankyung.com/article/2026090819791'
+    source: '한국경제'
+    date: '2026-09-08'
+  - title: '국민연금, 5% 이상 국내주식 462조원...삼성전자·SK하이닉스가 비중 55.5%'
+    url: 'https://www.efnews.co.kr/news/articleView.html?idxno=130954'
+    source: '파이낸셜신문'
+    date: '2026-07-14'
+  - title: '美지수 추종 ETF에 뭉칫돈…「삼전닉스+채권」 상품도 상위권'
+    url: 'https://www.fnnews.com/news/202608191822595457'
+    source: '파이낸셜뉴스'
+    date: '2026-08-19'
 ---
 
-가장 큰 반도체 ETF에 100만 원을 넣으면 삼성전자와 SK하이닉스에 실제로 들어가는 돈은 50만 원 안팎입니다. 두 회사가 국내 반도체 상위 열 곳 시가총액의 93%를 차지하는데도 상품 안에서는 절반에 머뭅니다.
+한국 대표 기업 200곳에 나눠 투자하는 펀드가 있습니다. 여기에 100만 원을 넣으면 62만 원가량이 삼성전자와 SK하이닉스, 단 두 회사로 갑니다.
 
-반도체 대장주 두 곳을 한 번에 사는 상품으로 알고 샀다면, 계좌 속 돈의 절반은 생각과 다른 곳에 가 있습니다. 두 회사보다 훨씬 작은 여덟 회사가 그 절반을 나눠 받습니다.
+이번에는 반도체 회사만 모은 펀드에 같은 돈을 넣어 보겠습니다. 두 회사로 가는 돈이 훨씬 많을 것 같지만 절반쯤에 그칩니다. 모둠 과일 바구니를 샀더니 사과와 배가 60%를 넘고, 정작 ‘사과·배 특선’ 바구니에는 그 둘이 절반만 들어 있는 것과 같습니다.
 
-두 회사가 시장을 끌어올리는 해일수록 이 엇갈림은 커집니다. 두 회사 주가가 오를수록 이 상품은 오른 만큼 두 회사를 덜어 내고 작은 회사를 더 사들이도록 규칙이 짜여 있기 때문입니다. 10월 8일 정기변경 때 이 상품에서 삼성전자 주식이 대거 팔려 나가는 것도 이 규칙이 정한 날짜에 맞춘 매매일 뿐, 삼성전자 실적을 나쁘게 본 결과가 아닙니다.
+주식을 직접 하지 않아도 연금으로 쌓아 둔 돈이 두 회사 주가에 따라 불어나거나 줄어들 수 있습니다. 두 펀드는 모두 6월 말 미래에셋증권 퇴직연금 계좌에 가장 많이 담긴 상품 여섯 개 안에 들었습니다. 국민연금도 두 회사 주식을 많이 갖고 있습니다. 국민연금이 지분 5% 이상 보유한 국내 상장사들의 주식 평가액을 합치면, 올해 7월 10일 종가 기준으로 절반 이상이 삼성전자와 SK하이닉스 몫이었습니다.
 
-## 반도체 시가총액 대부분을 차지하는 두 회사, 왜 ETF 안에선 25%씩일까
+골고루 담았다는 펀드는 왜 두 회사에 쏠렸고, 반도체 펀드는 왜 두 회사를 덜 담았을까요?
 
-국내 반도체 ETF 가운데 가장 큰 상품은 미래에셋자산운용의 TIGER 반도체TOP10입니다. 10월 2일 기준 순자산이 10조6000억 원에 이르고, 2026년 들어 2월 말까지 개인 투자자만 1조2600억 원어치를 순매수했습니다.
+## 200곳에 나눠 담는데 왜 5000원씩이 아닐까
 
-지수 산출 회사 FnGuide는 반도체로 분류된 회사 가운데 최근 한 달 평균 시가총액이 큰 열 곳을 골라 이 상품의 기준 지수를 만듭니다. 1위와 2위에는 25%씩을 주고, 남은 50%는 나머지 여덟 곳이 나눠 갖습니다. 여덟 곳 사이에서는 유동시가총액에 따라 나눕니다. 대주주가 묶어 둔 지분을 빼고 시장에서 실제로 사고팔 수 있는 주식만 센 시가총액입니다. 구성은 해마다 4월과 10월에 다시 맞춥니다.
+두 펀드는 모두 ETF라고 부르는 상품입니다. 주식을 한 종목씩 사는 일이 과일을 하나씩 고르는 일이라면, ETF는 미리 꾸려 놓은 과일 바구니를 통째로 사는 것과 같습니다. 대표 기업 200곳을 담은 바구니가 ‘코스피200’ ETF이고, 반도체 회사만 담은 바구니가 반도체 ETF입니다.
 
-두 회사가 얼마나 큰지 놓고 보면 25%가 얼마나 작은 자리인지 실감이 납니다. 10월 초 삼성전자 시가총액은 약 1610조 원, SK하이닉스는 약 1340조 원에 이릅니다. 같은 상품에 담긴 한미반도체는 26조 원, 리노공업과 DB하이텍은 6조 원대에 머뭅니다. 열 회사 시가총액을 다 더하면 두 회사가 93%를 차지하지만 상품 안에서 받는 자리는 절반에 머뭅니다.
+100만 원을 200곳에 똑같이 나누면 한 곳에 5000원씩 들어갑니다. 하지만 코스피200 ETF는 그렇게 나누지 않습니다. 덩치가 큰 회사에는 많이, 작은 회사에는 적게 투자합니다. 한국 주식시장을 그대로 줄여 놓은 축소판을 만드는 것이 목표이기 때문입니다. 시장에서 삼성전자가 차지하는 비중이 3분의 1이라면 ETF에도 그만큼 담아야 시장이 오르고 내리는 대로 따라 움직일 수 있습니다.
 
-<figure style="margin:2.4rem 0;">
-  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:1.2rem;">TIGER 반도체TOP10에 담긴 열 회사, 시가총액 크기와 상품 안 비중(10월 초)</figcaption>
+그러다 보니 두 회사의 덩치가 커질수록 ETF에서 차지하는 비중도 커졌습니다. 올해 9월 23일 대표적인 코스피200 ETF인 KODEX 200에는 삼성전자가 34.2%, SK하이닉스가 27.8% 들어 있었습니다.
 
-  <div style="font-size:.8rem;opacity:.7;margin-bottom:.5rem;">삼성전자·SK하이닉스</div>
-  <div style="margin-bottom:.7rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span style="opacity:.75;">열 곳 시가총액 가운데</span><span>92.9%</span>
-    </div>
-    <div style="height:14px;width:100%;border:1.5px solid currentColor;opacity:.55;border-radius:0 4px 4px 0;box-sizing:border-box;"></div>
-  </div>
-  <div style="margin-bottom:1.3rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span style="opacity:.75;">상품 안 비중</span><span style="font-weight:700;">49.8%</span>
-    </div>
-    <div style="height:14px;width:53.6%;background:currentColor;border-radius:0 4px 4px 0;"></div>
-  </div>
+## 한 회사는 30%까지만, 코스피200은 예외가 됐다
 
-  <div style="font-size:.8rem;opacity:.7;margin-bottom:.5rem;">SK스퀘어(SK하이닉스 지분 약 20%를 가진 지주회사)</div>
-  <div style="margin-bottom:.7rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span style="opacity:.75;">열 곳 시가총액 가운데</span><span>4.8%</span>
-    </div>
-    <div style="height:14px;width:5.2%;border:1.5px solid currentColor;opacity:.55;border-radius:0 4px 4px 0;box-sizing:border-box;"></div>
-  </div>
-  <div style="margin-bottom:1.3rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span style="opacity:.75;">상품 안 비중</span><span style="font-weight:700;">20.1%</span>
-    </div>
-    <div style="height:14px;width:21.7%;background:currentColor;border-radius:0 4px 4px 0;"></div>
-  </div>
+원래 ETF에는 한 회사에 지나치게 많은 돈이 몰리지 않도록 하는 규정이 있습니다. 계란을 한 바구니에 담지 말라는 격언처럼, 한 회사 주식은 전체 자산의 30%까지만 담는 것이 원칙입니다.
 
-  <div style="font-size:.8rem;opacity:.7;margin-bottom:.5rem;">장비·부품·파운드리 회사 일곱 곳</div>
-  <div style="margin-bottom:.7rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span style="opacity:.75;">열 곳 시가총액 가운데</span><span>2.3%</span>
-    </div>
-    <div style="height:14px;width:2.4%;border:1.5px solid currentColor;opacity:.55;border-radius:0 4px 4px 0;box-sizing:border-box;"></div>
-  </div>
-  <div>
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span style="opacity:.75;">상품 안 비중</span><span style="font-weight:700;">29.5%</span>
-    </div>
-    <div style="height:14px;width:31.8%;background:currentColor;border-radius:0 4px 4px 0;"></div>
-  </div>
+그런데 2020년 들어 코스피200에서 삼성전자 하나가 30%를 넘어섰습니다. 규정대로 30%만 담으면 실제 시장의 움직임을 제대로 따라가기 어려워집니다. 2020년 4월 자본시장법 시행령이 바뀌면서 코스피200처럼 대표 시장지수를 따라가는 ETF는 한 종목을 30% 넘게 담을 수 있게 됐습니다. 한국거래소도 이에 맞춰 코스피200의 시가총액 비중 상한제를 없앴습니다.
 
-  <figcaption style="font-size:.84rem;opacity:.6;margin-top:1rem;">테두리만 있는 막대가 회사 크기, 채운 막대가 실제로 담긴 비중입니다. 일곱 곳은 한미반도체·주성엔지니어링·이수페타시스·원익IPS·이오테크닉스·DB하이텍·리노공업이고, 나머지 0.5%는 현금 등입니다</figcaption>
-</figure>
+반도체처럼 한 업종만 담는 ETF에는 이 예외가 적용되지 않습니다. 국내에서 가장 큰 반도체 ETF인 TIGER 반도체TOP10은 한 회사에 배정하는 비중을 이보다 더 낮게 잡았습니다. 덩치가 큰 반도체 회사 열 곳을 골라 1위와 2위에 각각 25%씩 배정하고, 남은 절반을 나머지 여덟 곳에 크기에 따라 나눕니다. 30%가 법으로 정한 한도라면 25%는 이 상품이 따라가는 지수에서 정한 목표 비중입니다. 두 회사를 더해도 절반쯤에 그치는 까닭입니다.
 
-여덟 곳 가운데 SK스퀘어는 성격이 조금 다릅니다. SK하이닉스 지분 약 20%를 가진 지주회사여서 회사 가치 대부분이 SK하이닉스 주가를 따라 움직입니다. 이 회사를 빼면 장비·부품 회사를 중심으로 일곱 곳이 남습니다. 일곱 곳의 시가총액은 다 합쳐도 열 곳 전체의 2% 남짓입니다. 열 곳을 시가총액대로 담았다면 100만 원 가운데 2만 원 남짓이 갔을 회사들에, 이 상품은 30만 원 가까이를 넣습니다.
+## 잘나가는 회사 주식을 왜 2100억 원어치나 팔까
 
-## 두 회사가 오를수록 ETF가 두 회사를 파는 까닭
+25%씩 맞춰 두어도 주가가 움직이면 비중은 달라집니다. 많이 오른 회사의 비중은 목표치보다 커집니다. 그래서 해마다 4월과 10월에 비중을 다시 맞춥니다. 목표보다 비중이 커진 종목은 덜어 내고, 작아진 종목은 채웁니다. 이렇게 투자 비중을 조정하는 일을 ‘리밸런싱’이라고 부릅니다.
 
-25%는 한 번 맞춰 두면 그대로 있는 숫자가 아닙니다. 4월에 두 회사를 25%씩 맞춰 놓아도 그 뒤 주가가 오르내리면 비중도 함께 움직입니다. 10월 초 이 상품 안의 삼성전자 비중은 27% 가까이로 불어나 있었습니다. 4월 이후 삼성전자 주가가 상품 안 다른 종목들보다 더 많이 올랐다는 뜻입니다.
+10월 2일 이 상품에서 삼성전자 비중은 26.98%였습니다. 목표보다 1.98%포인트 높았습니다.
 
-10월 정기변경 때 이 상품은 삼성전자 비중을 25%로 되돌리려고 약 2100억 원어치를 팝니다. 국내 반도체 ETF 일곱 개는 옵션 만기일인 10월 8일에 비중 조정을 몰아서 합니다. 삼성증권은 이날 SK하이닉스 약 900억 원, SK스퀘어 약 800억 원어치의 매수 주문이 나올 것으로 추산했습니다. 한미반도체·주성엔지니어링·이수페타시스·원익IPS에도 200억 원 안팎씩 사자 주문이 들어갈 전망입니다.
+상품 전체에 들어 있는 돈은 약 10조6000억 원입니다. 당시 순자산을 기준으로 삼성전자 비중을 25%까지 낮춘다고 단순 계산하면 약 2100억 원어치를 줄여야 합니다. 새 비중은 10월 12일부터 적용되지만, 실제 매매 주문은 그 전인 8일에 몰릴 것으로 보입니다.
 
-오른 종목을 덜어 내 덜 오른 종목을 사는 매매가 정해진 날짜마다 돌아옵니다. 회사의 실적이나 전망을 따져서 내는 주문이 아니어서, 정기변경을 앞두고 나오는 「삼성전자 2100억 매물」 같은 소식은 회사에 대한 시장의 평가가 아니라 반년마다 돌아오는 비중 조정을 미리 알리는 내용입니다.
+2100억 원어치를 판다는 소식은 악재처럼 들립니다. 하지만 회사의 실적이나 전망이 나빠져서 파는 것이 아닙니다. 다른 회사보다 주가가 많이 올라 목표 비중을 넘겼기 때문에 정해진 규칙에 따라 줄이는 것입니다. 목표 비중보다 낮은 SK하이닉스는 반대로 비중을 늘립니다.
 
-다른 반도체 ETF도 선을 긋는 방식만 다를 뿐 두 회사를 시가총액만큼 담지 않습니다. KODEX 반도체와 TIGER 반도체가 따라가는 KRX 반도체지수는 정기변경 때 한 종목 비중을 20%로 묶습니다. 9월 10일 정기변경 직전 이 지수 안의 SK하이닉스 비중은 37% 가까이, 삼성전자는 23%까지 올라 있었고, 두 회사 주식 1조 원어치 넘는 매도 주문이 예고됐습니다. 순자산 6조 원 규모인 SOL AI반도체TOP2플러스에서도 10월 초 두 회사 비중은 합쳐서 46% 정도에 그칩니다.
+## SK스퀘어를 열어 보니 SK하이닉스가 들어 있다
 
-두 회사에 돈을 몰아 담는 상품은 따로 생겼습니다. 지수를 따라가는 ETF는 그동안 열 종목 이상으로 구성하고 한 종목에 30% 넘게 담지 못하도록 시행령으로 정해져 있었습니다. 정부는 2026년 4월 이 시행령을 고쳐 삼성전자나 SK하이닉스 같은 우량주 한 종목만 담는 단일종목 ETF의 상장 길을 열었습니다. 두 회사만 사고 싶은 사람에게는 그 상품이 있고, 반도체 ETF는 여러 회사에 나눠 담는 상품으로 남아 있습니다.
+한 회사를 25%까지만 담으니 반도체 ETF는 두 회사 주가에 덜 흔들릴 것 같습니다. 그런지 확인하려면 두 회사 다음으로 많이 담은 SK스퀘어를 봐야 합니다. 100만 원 가운데 20만 원쯤이 이 회사로 갑니다.
 
-![경기도의 한 반도체 장비 공장에서 작업자들이 증착 장비의 금속 챔버를 조립하고 있습니다. 생성형 AI로 만든 이미지입니다.](/images/chipequipmentassembly.png)
+SK스퀘어는 SK하이닉스 주식을 잔뜩 넣어 둔 금고와 비슷한 회사입니다. SK하이닉스 주식의 약 20%를 갖고 있습니다. SK증권은 SK스퀘어가 가진 재산에서 부채 등을 뺀 순자산가치의 98% 이상이 이 주식에서 나온다고 계산했습니다. SK하이닉스 주가가 크게 움직이면 SK스퀘어의 기업가치도 크게 달라질 수밖에 없습니다.
 
-## 같은 날 같은 주문에 왜 작은 장비 회사 주가가 더 흔들릴까
+물론 금고의 값이 안에 든 주식과 똑같이 움직이지는 않습니다. SK스퀘어는 별도로 상장된 회사이고, 주식시장에서는 보유한 재산 가치보다 낮은 가격에 거래되기도 합니다. SK증권이 9월 말 내놓은 분석을 보면, SK하이닉스가 자사주를 사들이기 시작한 뒤 SK하이닉스 주가가 17.7% 오르는 동안 SK스퀘어는 11.4% 올랐습니다.
 
-사들이는 금액을 그 종목이 하루에 거래되는 금액과 견주면 차이가 커집니다. 삼성증권 추산으로 10월 8일 SK하이닉스에 들어갈 매수 금액은 최근 하루 평균 거래대금의 2%에도 못 미칩니다. 이수페타시스 주식은 평소 하루에 거래되는 물량의 4분의 1이 넘는 양을 ETF들이 한꺼번에 사 가는 셈입니다.
+결국 투자한 돈을 두 가지로 나눠 봐야 합니다. 삼성전자와 SK하이닉스 주식을 직접 산 돈이 있고, SK스퀘어를 통해 SK하이닉스 주가의 영향을 간접적으로 받는 돈이 있습니다.
 
-<figure style="margin:2.4rem 0;">
-  <figcaption style="font-size:.9rem;opacity:.75;margin-bottom:1.2rem;">10월 8일 반도체 ETF가 사들일 금액, 그 종목의 최근 하루 평균 거래대금과 견준 크기(삼성증권 추산)</figcaption>
+| 100만 원을 넣으면 | KODEX 200 | TIGER 반도체TOP10 |
+| --- | --- | --- |
+| 직접: 삼성전자·SK하이닉스 | 62만 원 | 50만 원 |
+| 간접: SK스퀘어 | 3만 원 | 20만 원 |
+| **세 회사를 더하면** | **65만 원** | **70만 원** |
+| 나머지 회사 | 35만 원 (자동차·금융 등) | 30만 원 (반도체 장비·부품 등) |
 
-  <div style="margin-bottom:1rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span>이수페타시스</span><span style="font-weight:700;">27.5%</span>
-    </div>
-    <div style="height:14px;background:currentColor;width:100%;border-radius:0 4px 4px 0;"></div>
-  </div>
-  <div style="margin-bottom:1rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span>원익IPS</span><span style="font-weight:700;">14.8%</span>
-    </div>
-    <div style="height:14px;background:currentColor;width:53.8%;border-radius:0 4px 4px 0;"></div>
-  </div>
-  <div style="margin-bottom:1rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span>SK스퀘어</span><span style="font-weight:700;">14.7%</span>
-    </div>
-    <div style="height:14px;background:currentColor;width:53.5%;border-radius:0 4px 4px 0;"></div>
-  </div>
-  <div style="margin-bottom:1rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span>한미반도체</span><span style="font-weight:700;">12.6%</span>
-    </div>
-    <div style="height:14px;background:currentColor;width:45.8%;border-radius:0 4px 4px 0;"></div>
-  </div>
-  <div style="margin-bottom:1rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span>주성엔지니어링</span><span style="font-weight:700;">7.2%</span>
-    </div>
-    <div style="height:14px;background:currentColor;width:26.2%;border-radius:0 4px 4px 0;"></div>
-  </div>
-  <div style="margin-bottom:1rem;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:.84rem;margin-bottom:.3rem;gap:1rem;">
-      <span>SK하이닉스</span><span style="font-weight:700;">1.6%</span>
-    </div>
-    <div style="height:14px;background:currentColor;width:5.8%;border-radius:0 4px 4px 0;"></div>
-  </div>
+KODEX 200은 9월 23일, TIGER 반도체TOP10은 10월 2일 비중을 만 원 단위로 반올림한 금액입니다. 비중은 날마다 조금씩 바뀝니다. 세 회사를 더한 금액은 간접적인 영향까지 고려한 참고치입니다. 그 돈이 모두 삼성전자와 SK하이닉스 주가에 똑같이 움직인다는 뜻은 아닙니다.
 
-  <figcaption style="font-size:.84rem;opacity:.6;margin-top:1rem;">사들이는 금액은 SK하이닉스가 가장 크지만, 그 회사 주식이 하루에 오가는 규모에 견주면 가장 작습니다</figcaption>
-</figure>
+직접 산 돈만 보면 코스피200 ETF가 더 쏠려 있습니다. 하지만 SK스퀘어를 거친 돈까지 더하면 순서가 바뀝니다. 세 회사 주가가 각각 10%씩 떨어지고 나머지 종목은 그대로라고 가정해 보겠습니다. SK스퀘어도 다른 두 회사와 마찬가지로 10% 하락한다면, 100만 원을 넣은 사람의 손실은 KODEX 200에서 6만5000원, TIGER 반도체TOP10에서 7만 원입니다. 차이는 5000원입니다.
 
-9월 KRX 반도체지수 정기변경 때는 차이가 더 컸습니다. SK하이닉스에서 빠져나갈 금액은 하루 평균 거래대금의 5분의 1 정도였지만, 리노공업으로 들어갈 금액은 하루 거래대금의 네 배를 넘었습니다. 한미반도체에도 거의 사흘 치 거래대금에 해당하는 사자 주문이 몰릴 것으로 추산됐습니다. 평소 며칠에 걸쳐 오갈 주식을 하루 안에 한쪽이 사들이니 작은 회사 주가가 크게 흔들릴 여지가 생깁니다. 삼성증권도 이번 정기변경이 옵션 만기일과 겹쳐 사고파는 주문이 한꺼번에 부딪치면 가격 변동이 커질 수 있다고 경고했습니다.
+두 상품의 수익률은 나머지 회사에서도 달라집니다. 반도체 ETF에는 주성엔지니어링과 한미반도체처럼 반도체 장비를 만드는 회사도 들어 있습니다. 10월 5일 서울경제 보도에 나온 최근 한 달 상승률은 주성엔지니어링 37.0%, 한미반도체 26.5%였습니다. 이런 회사의 주가가 많이 오를 때는 반도체 ETF가 유리합니다.
 
-## 25% 규칙, 대형주 장세엔 손해이고 장비주 장세엔 이득
+![경기도의 한 반도체 장비 공장에서 작업자들이 증착 장비의 금속 챔버를 조립하고 있습니다.](/images/chipequipmentassembly.png)
+*경기도의 한 반도체 장비 공장에서 작업자들이 증착 장비의 금속 챔버를 조립하고 있습니다. 생성형 AI로 만든 이미지입니다.*
 
-두 회사만 계속 오르는 시기에는 이 상품의 수익이 두 회사를 직접 산 경우보다 낮아집니다. 반년마다 더 오른 삼성전자를 팔아 덜 오른 종목을 사들이기 때문입니다. 두 회사가 코스피를 끌어올린 2026년 같은 해라면 「반도체 ETF보다 두 회사를 직접 샀으면 더 벌었을 것」이라는 계산이 나올 수 있습니다.
+## 위험을 나누려고 하나 더 샀는데 같은 회사였다
 
-장비·부품 회사가 더 오르는 시기에는 반대가 됩니다. 최근 한 달 사이 주성엔지니어링 주가는 37%, 한미반도체는 26.5%, 원익IPS는 25.6% 올랐습니다. 세 회사의 시가총액은 열 곳 전체의 1% 남짓이지만 이 상품 안에서는 16%를 차지합니다. 이런 구간에서는 시가총액대로 담은 바구니보다 이 상품이 더 법니다.
+한쪽은 대표 기업 200곳, 다른 쪽은 반도체 회사 열 곳을 담았으니 둘을 같이 사면 위험이 나뉠 것 같습니다.
 
-두 대형주의 상승을 그대로 누리고 싶은 투자자에게 이 상품은 답답하게 느껴질 수 있습니다. 장비·부품 회사의 상승까지 함께 담고 싶은 투자자에게는 이 설계가 그대로 장점입니다. 25%라는 규칙이 손해일지 이득일지는 투자자가 대형주와 그 주변 회사 가운데 어느 쪽에 기대를 거느냐에 따라 갈립니다.
+100만 원씩 넣고 위 표대로 더해 보면 200만 원 중 135만 원(67.5%)이 세 회사로 갑니다. 코스피200 ETF만 샀을 때의 65%보다 조금 높습니다. 위험을 나누려고 다른 ETF를 샀지만, 결과적으로 같은 대형주에 투자하는 돈의 비중을 더 높인 셈입니다.
 
-## 93%는 대주주 지분까지 넣은 시가총액으로 계산한 값이다
+쏠려 있다고 나쁜 상품은 아닙니다. 세 회사 주가가 오를 때는 그만큼 더 벌 수 있습니다. 다만 여러 곳에 나눠 투자했다고 생각했다면 실제 투자 내용은 예상과 다를 수 있습니다.
 
-시가총액은 증권 정보 서비스에 올라온 값을 썼고, 기준 시각이 종목마다 조금 다릅니다. 한미반도체·SK스퀘어 등은 10월 2일 종가, 삼성전자와 SK하이닉스는 10월 6일 장중 값입니다. 삼성전자는 보통주만 셌습니다. 지수는 유동시가총액으로 배분하므로 대주주 지분을 뺀 크기로 다시 계산하면 「93%」는 조금 달라질 수 있습니다. 다만 두 회사가 열 곳 가운데 압도적으로 크다는 결론이 바뀔 정도는 아닙니다.
+퇴직연금이나 증권 계좌에 있는 ETF도 직접 확인할 수 있습니다.
 
-상품 안 비중(삼성전자 26.94%, SK하이닉스 22.89%, SK스퀘어 20.14% 등)은 운용사 공시 원문이 아니라 ETF 정보 사이트에 정리된 10월 구성 자료에서 가져왔습니다. 삼성전자 비중은 서울경제가 보도한 26.98%와 거의 같았습니다.
+1. 운용사 누리집에서 내 ETF 이름을 검색합니다.
+2. ‘구성 종목’에서 회사별 비중을 확인합니다.
+3. 내가 넣은 돈에 그 비중을 곱합니다. KODEX 200에 100만 원을 넣었다면 34만2000원이 삼성전자에 투자된 셈입니다.
 
-10월 8일 매매 금액은 삼성증권이 추정한 값이고, 지수 회사가 바뀌는 구성 종목을 미리 공개하지 않아 실제 주문은 달라질 수 있습니다. 9월 KRX 반도체지수의 SK하이닉스 매도 예상액도 증권사와 보도에 따라 1조1300억 원에서 1조2440억 원까지 차이가 났습니다.
-
-SK스퀘어를 「두 회사가 아닌 곳」으로 센 것은 상품 구성 그대로를 따른 분류입니다. SK스퀘어 가치 대부분이 SK하이닉스 지분에서 나오므로, 지주회사를 거친 간접 노출까지 치면 이 상품에서 SK하이닉스 주가에 걸린 돈은 22.89%보다 큽니다. 그렇게 세면 두 회사 쪽으로 가는 돈은 절반을 넘습니다. 이 글에서 말한 「절반」은 두 회사 주식을 직접 담은 비중만 셌습니다.
-
-한 종목 30% 한도와 열 종목 요건이 2026년 4월 개정 뒤 여러 종목을 담는 일반 지수형 ETF에 그대로 남았는지는 시행령 원문으로 확인하지 못했습니다. 보도는 단일종목 ETF를 허용한 대목만 다뤘습니다. 최근 한 달 장비주 상승이 정기변경을 앞둔 매수 기대 때문인지 실적 기대 때문인지도 가려내지 못했습니다.
+ETF 이름에 적힌 종목 수나 업종만으로는 내 돈이 얼마나 분산돼 있는지 알 수 없습니다. 어떤 회사가 얼마나 들어 있는지, SK스퀘어처럼 이름은 달라도 특정 기업의 주가에 크게 영향을 받는 회사가 있는지까지 살펴봐야 합니다. 200개 기업에 투자한다는 숫자가 내 돈을 저절로 나눠 주지는 않습니다.
