@@ -11,7 +11,7 @@ references:
     url: 'https://carefor.co.kr/ct_att/contents_article/0/202611/46945/EK7Q4S4Iuz.pdf'
     source: '보건복지부(케어포 게재본)'
     date: '2026-10-30'
-  - title: '「2025 노인장기요양보험 통계연보」 발간 보도자료'
+  - title: '‘2025 노인장기요양보험 통계연보’ 발간 보도자료'
     url: 'https://kiri.or.kr/PDF/weeklytrend/20260713/trend20260713_1.pdf'
     source: '국민건강보험공단(보험연구원 게재본)'
     date: '2026-06-29'

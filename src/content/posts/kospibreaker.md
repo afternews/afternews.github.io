@@ -1,5 +1,5 @@
 ---
-title: "「코스피 8% 급락」 속보가 뜬 날, 내 퇴직연금도 8% 줄었을까"
+title: "‘코스피 8% 급락’ 속보가 뜬 날, 내 퇴직연금도 8% 줄었을까"
 description: 코스피가 급락해 거래까지 멈춘 날에도 주가가 오른 종목이 100개가 넘었습니다. 속보에 나온 하락률과 내 연금이나 펀드에서 실제로 줄어든 돈은 크게 다를 수 있습니다.
 pubDate: 2026-10-16
 section: 경제
@@ -27,7 +27,7 @@ references:
     url: 'https://www.joongangenews.com/news/articleView.html?idxno=555433'
     source: '중앙이코노미뉴스'
     date: '2026-10-15'
-  - title: '코스피, 또 다시 「검은 목요일」…사이드카에 서킷 브레이커까지'
+  - title: '코스피, 또 다시 ‘검은 목요일’…사이드카에 서킷 브레이커까지'
     url: 'https://www.mediapen.com/news/view/1130225'
     source: '미디어펜'
     date: '2026-10-15'
@@ -39,11 +39,11 @@ references:
     url: 'https://www.investchosun.com/site/data/html_dir/2026/03/04/2026030480129.html'
     source: '인베스트조선'
     date: '2026-03-04'
-  - title: '퇴직연금 500조 시대…수익률 역대 최고에도 「운용 격차」 커졌다'
+  - title: '퇴직연금 500조 시대…수익률 역대 최고에도 ‘운용 격차’ 커졌다'
     url: 'https://www.etoday.co.kr/news/view/2586293'
     source: '이투데이(고용노동부·금융감독원 투자 백서)'
     date: '2026-05-20'
-  - title: '[심층분석] 퇴직연금 500조 시대, 「적립」에서 「인출」로'
+  - title: '[심층분석] 퇴직연금 500조 시대, ‘적립’에서 ‘인출’로'
     url: 'https://www.newsvalue.kr/news/articleView.html?idxno=24688'
     source: '뉴스밸류'
     date: '2026-09-29'

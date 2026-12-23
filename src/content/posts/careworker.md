@@ -7,11 +7,11 @@ tags: ['자료 해부', '판단하는 법']
 cover: '/images/hungsmocks.png'
 coverAlt: '요양시설 복도에서 요양보호사가 휠체어를 밀고 가는 모습. 생성형 AI로 만든 이미지입니다.'
 references:
-  - title: '「2025 노인장기요양보험 통계연보」 발간 (보도자료)'
+  - title: '‘2025 노인장기요양보험 통계연보’ 발간 (보도자료)'
     url: 'https://kiri.or.kr/PDF/weeklytrend/20260713/trend20260713_1.pdf'
     source: 국민건강보험공단 (보험연구원 주간 동향 수록)
     date: '2026-06-30'
-  - title: '장기요양 재가 어르신 10명 중 7명, 「아파도 살던 집에서 살겠다」 — 2025년 장기요양실태조사 결과 발표'
+  - title: '장기요양 재가 어르신 10명 중 7명, ‘아파도 살던 집에서 살겠다’ — 2025년 장기요양실태조사 결과 발표'
     url: 'https://eiec.kdi.re.kr/policy/materialView.do?num=285126'
     source: 보건복지부 (KDI 경제교육·정보센터 수록)
     date: '2026-08-07'
@@ -23,19 +23,19 @@ references:
     url: 'https://www.kdi.re.kr/research/focusView?pub_no=19161'
     source: 한국개발연구원
     date: '2026-04-16'
-  - title: '노동부 「실제 현장에서 일하는 요양보호사 확충 노력」'
+  - title: '노동부 ‘실제 현장에서 일하는 요양보호사 확충 노력’'
     url: 'https://www.korea.kr/briefing/actuallyView.do?newsId=148950809'
     source: 대한민국 정책브리핑(고용노동부)
     date: '2025-10-10'
-  - title: '2026년도 장기요양보험료율 0.9448% (보건복지부 보도자료, 「보건복지 소식 광장」 수록)'
+  - title: '2026년도 장기요양보험료율 0.9448% (보건복지부 보도자료, ‘보건복지 소식 광장’ 수록)'
     url: 'https://www.kihasa.re.kr/api/kihasa/file/download?seq=31808'
     source: 보건복지부 (한국보건사회연구원 수록)
     date: '2025-11-04'
-  - title: '「아파도 집에서」…장기요양 수급자 69% 「재가 희망」, 3년새 20%p↑'
+  - title: '‘아파도 집에서’…장기요양 수급자 69% ‘재가 희망’, 3년새 20%p↑'
     url: 'https://www.news1.kr/amp/economy/trend/6250978'
     source: 뉴스1
     date: '2026-08-07'
-  - title: '몸 불편해져도 내 집에서 산다…노인 10명 중 7명 「요양시설 안 갈래」'
+  - title: '몸 불편해져도 내 집에서 산다…노인 10명 중 7명 ‘요양시설 안 갈래’'
     url: 'https://www.mt.co.kr/policy/2026/08/06/2026080611242057208'
     source: 머니투데이
     date: '2026-08-06'

@@ -104,19 +104,19 @@ OECD 보고서와 각국 분석이 함께 꼽는 요인들이 있습니다.
   <div style="display:flex;flex-wrap:wrap;gap:1.2rem;">
     <div style="flex:1 1 240px;border:1px solid currentColor;border-radius:10px;padding:1.1rem 1.2rem;">
       <div style="font-weight:700;margin-bottom:.7rem;">교사 부족</div>
-      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">OECD 평균 학생 10명 중 4명이 「교사가 부족해 수업에 지장이 있다」고 교장이 답한 학교에 다닙니다. 그리고 이 부족은 <strong>사회경제적으로 불리한 학교와 공립학교에 더 몰려 있습니다.</strong></div>
+      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">OECD 평균 학생 10명 중 4명이 ‘교사가 부족해 수업에 지장이 있다’고 교장이 답한 학교에 다닙니다. 그리고 이 부족은 <strong>사회경제적으로 불리한 학교와 공립학교에 더 몰려 있습니다.</strong></div>
     </div>
     <div style="flex:1 1 240px;border:1px solid currentColor;border-radius:10px;padding:1.1rem 1.2rem;">
       <div style="font-weight:700;margin-bottom:.7rem;">팬데믹의 긴 꼬리</div>
-      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">2025년의 만 15세는 학교가 닫혔을 때 초등학생이었습니다. 한 연구자의 표현으로는 「팬데믹의 꼬리가 아주 길다」는 것입니다.</div>
+      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">2025년의 만 15세는 학교가 닫혔을 때 초등학생이었습니다. 한 연구자의 표현으로는 ‘팬데믹의 꼬리가 아주 길다’는 것입니다.</div>
     </div>
     <div style="flex:1 1 240px;border:1px solid currentColor;border-radius:10px;padding:1.1rem 1.2rem;">
       <div style="font-weight:700;margin-bottom:.7rem;">수업 중 산만</div>
-      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">학생 4명 중 1명 이상이 「대부분의 과학 수업에서 급우들이 디지털 기기 때문에 산만해진다」고 답했습니다. 기기 자체보다 <strong>교실 안에서의 사용</strong>이 지목됩니다.</div>
+      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">학생 4명 중 1명 이상이 ‘대부분의 과학 수업에서 급우들이 디지털 기기 때문에 산만해진다’고 답했습니다. 기기 자체보다 <strong>교실 안에서의 사용</strong>이 지목됩니다.</div>
     </div>
     <div style="flex:1 1 240px;border:1px solid currentColor;border-radius:10px;padding:1.1rem 1.2rem;">
       <div style="font-weight:700;margin-bottom:.7rem;">AI 챗봇</div>
-      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">OECD는 이번에 SNS보다 이쪽을 짚었습니다. 「숙제에 AI 챗봇을 쓰지 않는 학생이 쓰는 학생보다 대체로 점수가 높다」는 것입니다.</div>
+      <div style="font-size:.92rem;line-height:1.85;opacity:.85;">OECD는 이번에 SNS보다 이쪽을 짚었습니다. ‘숙제에 AI 챗봇을 쓰지 않는 학생이 쓰는 학생보다 대체로 점수가 높다’는 것입니다.</div>
     </div>
   </div>
 </figure>
