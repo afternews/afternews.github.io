@@ -7,11 +7,11 @@ tags: ['구조 읽기', '자료 해부']
 cover: '/images/batterydesignlab.png'
 coverAlt: '중국의 배터리 연구실에서 엔지니어 두 명이 작업대 위 배터리 모듈을 살펴보는 모습. 생성형 AI로 만든 이미지입니다.'
 references:
-  - title: '财政部 海关总署 税务总局关于调整部分电池消费税政策的公告(2026年第20号)'
+  - title: "财政部 海关总署 税务总局\u200B关于调整部分电池消费税\u200B政策的公告(2026年第20号)"
     url: 'https://fgk.chinatax.gov.cn/zcfgk/c102416/c5251171/content.html'
     source: 중국 재정부·해관총서·국가세무총국
     date: '2026-07-16'
-  - title: '关于《国家税务总局关于电池消费税征收管理有关事项的公告》的解读'
+  - title: "关于《国家税务总局\u200B关于电池消费税\u200B征收管理有关事项的公告》的解读"
     url: 'https://fgk.chinatax.gov.cn/zcfgk/c100015/c5251623/content.html'
     source: 중국 국가세무총국
     date: '2026-07-31'
